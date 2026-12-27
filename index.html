@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>고정우 | 포트폴리오</title>
+<meta content="고정우의 포트폴리오. 인하대학교 경영융합학부에서 공부하며 기획, 디자인, 협업을 경험하고 있습니다." name="description"/><meta content="#fafafa" name="theme-color"/>
+<meta content="고정우 | 포트폴리오" property="og:title"/><meta content="고정우의 포트폴리오. 인하대학교 경영융합학부에서 공부하며 기획, 디자인, 협업을 경험하고 있습니다." property="og:description"/>
+<link href="styles.css" rel="stylesheet"/>
+<script defer="" src="site.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css" rel="stylesheet"/><style id="economy-cover">
+/* Selected Work / Economy editorial series */
+.projects > [data-project="economy"] {grid-column:1 / -1; min-width:0}
+.projects .artwork.artwork-economy {
+  width:100%;aspect-ratio:3.18;background-color:#182341;
+  background-image:radial-gradient(ellipse at 48% 16%,#52639870,transparent 74%),
+    linear-gradient(90deg,#c5d6ff0b 1px,transparent 1px),linear-gradient(#c5d6ff0b 1px,transparent 1px);
+  background-size:auto,3.5cqw 3.5cqw,3.5cqw 3.5cqw;
+}
+.artwork-economy .ec-covers {position:absolute;inset:0;display:block;pointer-events:none}
+.artwork-economy .ec-cover {
+  position:absolute;display:block;width:20.55%;aspect-ratio:4/5;
+  left:var(--left);top:var(--top);transform:translate(-50%,-50%) rotate(var(--turn));
+  box-shadow:0 1.2cqw 2.5cqw -1.2cqw #000c,0 .23cqw .48cqw #060a1655;
+  transition:transform .64s cubic-bezier(.2,.83,.25,1);
+  border-radius:1.2% / .96%;overflow:hidden;
+}
+.artwork-economy .ec-cover img {width:100%;height:auto;display:block}
+.ec-cover:nth-child(1){--left:16%;--top:53%;--turn:-6deg;--shift:-2%}
+.ec-cover:nth-child(2){--left:38.6%;--top:47%;--turn:3deg;--shift:-1%;transition-delay:40ms}
+.ec-cover:nth-child(3){--left:61.4%;--top:53%;--turn:-3deg;--shift:1%;transition-delay:80ms}
+.ec-cover:nth-child(4){--left:84%;--top:47%;--turn:6deg;--shift:2%;transition-delay:120ms}
+@media(min-width:761px){
+  .projects [data-project="economy"] .project-copy p:last-child{max-width:60em}
+}
+@media(max-width:760px){
+  .projects .artwork.artwork-economy{aspect-ratio:1.26;background-size:auto,8cqw 8cqw,8cqw 8cqw}
+  .artwork-economy .ec-cover{width:36%;box-shadow:0 2.2cqw 4.8cqw -1.7cqw #0308179c,0 .2cqw .6cqw #12182c27}
+  .ec-cover:nth-child(1){--left:21.5%;--top:36%;--turn:-8deg;--shift:-3%}
+  .ec-cover:nth-child(2){--left:39%;--top:63%;--turn:5deg;--shift:-1%;z-index:2}
+  .ec-cover:nth-child(3){--left:60.7%;--top:34.5%;--turn:-4deg;--shift:1%}
+  .ec-cover:nth-child(4){--left:78.5%;--top:62%;--turn:7deg;--shift:3%;z-index:3}
+}
+@media(prefers-reduced-motion:no-preference){
+  html:not(.mx-paused) [data-project="economy"]:is(:hover,:focus-visible,.mx-preview) .ec-cover{
+    transform:translate(calc(-50% + var(--shift)),-53%) rotate(0) scale(1.028)
+  }
+}
+html.mx-paused .artwork-economy .ec-cover {transition:none}
+@media(min-width:1041px){
+  .projects > [data-project="economy"]{grid-column:span 2}
+  .projects .artwork.artwork-economy{aspect-ratio:2.28}
+  .projects .artwork-economy .ec-cover{width:23.5%}
+}
+@media(min-width:761px) and (max-width:1040px){
+  .projects .artwork.artwork-economy{aspect-ratio:2.7}
+  .projects .artwork-economy .ec-cover{width:22.2%}
+}
+</style>
+<style id="yeouido-2008-styles">
+/* Selected Work / Yeouido 2008 KRX HTS Terminal */
+.projects > [data-project="yeouido-2008"] {grid-column:1 / -1; min-width:0}
+.projects .artwork.artwork-yeouido {
+  position:relative; width:100%; aspect-ratio:2.85;
+  background:#1f2732; overflow:hidden; color:#eff0f2;
+  font-family:'IBM Plex Mono','Pretendard',monospace;
+}
+.yd-bg {
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+  object-position:center 56%; filter:brightness(.56) contrast(1.08) saturate(.72);
+  transform:scale(1.02); transition:transform .72s cubic-bezier(.2,.83,.25,1);
+}
+.project-card:hover .artwork-yeouido .yd-bg,
+.project-card:focus-visible .artwork-yeouido .yd-bg {transform:scale(1.06)}
+.yd-shade {
+  position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(90deg,rgba(19,25,33,.92) 0%,rgba(24,33,45,.72) 48%,rgba(19,25,33,.46) 100%);
+}
+.yd-frame {
+  position:relative; z-index:2; height:100%;
+  display:flex; flex-direction:column; justify-content:space-between;
+  padding:clamp(14px,2.4cqw,28px) clamp(16px,3cqw,34px);
+}
+.yd-bar {
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  background:#2c486b; border:1px solid rgba(255,255,255,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.24);
+  padding:6px 10px; font-size:clamp(10px,1.05cqw,12px); color:#eef3f9;
+  letter-spacing:.02em;
+}
+.yd-bar-l {display:flex; align-items:center; gap:8px; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.yd-dot {width:7px; height:7px; border-radius:99px; background:#e05252; flex:none; box-shadow:0 0 0 2px rgba(224,82,82,.28)}
+.yd-winbtns {display:flex; gap:4px; flex:none; font-size:10px; opacity:.86}
+.yd-winbtns i {display:inline-flex; align-items:center; justify-content:center; width:15px; height:14px; font-style:normal; background:#e1e4e8; color:#181b20; border:1px solid #7d8590; line-height:1}
+.yd-main {
+  display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  align-items:end; gap:clamp(16px,3cqw,36px); margin:auto 0;
+  padding-top:clamp(10px,1.5cqw,18px);
+}
+.yd-meta {display:flex; align-items:center; gap:8px; font-size:clamp(10px,1.05cqw,12px); color:#b7c4d4; margin-bottom:8px; font-variant-numeric:tabular-nums}
+.yd-badge {background:rgba(209,32,32,.9); color:#fff; padding:2px 6px; font-weight:600; font-size:10px; letter-spacing:.04em}
+.yd-title {
+  margin:0; font-family:'Pretendard',sans-serif; font-weight:800;
+  font-size:clamp(26px,4.2cqw,52px); line-height:1.05; letter-spacing:-.04em; color:#f4f6f9;
+  text-shadow:0 2px 16px rgba(0,0,0,.45);
+}
+.yd-title span {color:#9fc2ee; font-family:'IBM Plex Mono',monospace; font-weight:600; letter-spacing:-.03em}
+.yd-sub {margin:8px 0 0; font-family:'Pretendard',sans-serif; font-size:clamp(12px,1.35cqw,15px); color:#cfd8e3; line-height:1.45; max-width:34em}
+.yd-chart-panel {
+  background:rgba(239,240,242,.95); border:1px solid #7d8590;
+  box-shadow:inset 1px 1px 0 #fff,0 14px 32px rgba(8,12,18,.42);
+  padding:clamp(8px,1.3cqw,14px); color:#181b20;
+}
+.yd-chart-head {
+  display:flex; justify-content:space-between; align-items:baseline; gap:8px;
+  font-size:clamp(10px,1cqw,11.5px); border-bottom:1px solid #c3c8cf;
+  padding-bottom:6px; margin-bottom:6px; font-variant-numeric:tabular-nums;
+}
+.yd-chart-head strong {font-weight:700; color:#181b20}
+.yd-chart-head .yd-dn {color:#1650a6; font-weight:700}
+.yd-chart-head .yd-up {color:#d12020; font-weight:700}
+.yd-chart-svg {display:block; width:100%; height:auto; max-height:108px}
+.yd-strip {
+  display:flex; flex-wrap:wrap; align-items:center; gap:clamp(10px,2cqw,22px);
+  padding-top:8px; border-top:1px solid rgba(255,255,255,.16);
+  font-size:clamp(10px,1.05cqw,12px); color:#d8e0ea; font-variant-numeric:tabular-nums;
+}
+.yd-strip b {color:#8fb8ec; font-weight:600; margin-right:5px}
+.yd-strip .up {color:#ff8080; font-weight:600}
+.yd-strip .dn {color:#7eb4ff; font-weight:600}
+
+@media(min-width:761px){
+  .projects [data-project="yeouido-2008"] .project-copy p:last-child{max-width:60em}
+}
+@media(max-width:760px){
+  .projects .artwork.artwork-yeouido {aspect-ratio:1.36}
+  .yd-main {grid-template-columns:1fr; gap:10px}
+  .yd-chart-panel {display:none}
+}
+@media(prefers-reduced-motion:reduce){.yd-bg{transition:none}}
+</style>
+<style id="offmenu-styles">
+.artwork-game{background:#2b1b12;color:#ffe8c2}
+.artwork-game img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:58% center;transform:scale(1.015);transition:transform .72s var(--ease)}
+.game-card-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,8,5,.83),rgba(13,8,5,.1) 72%);pointer-events:none}
+.game-card-title{font-family:Galmuri11,'NeoDunggeunmo','DungGeunMo','GulimChe',monospace;position:absolute;left:8%;bottom:10%;z-index:1;font-size:clamp(23px,9cqw,46px);line-height:1.05;letter-spacing:-.05em;font-weight:800;color:#ffe8c2;text-shadow:0 2px 10px #150b06}
+.project-card:hover .artwork-game img,.project-card:focus-visible .artwork-game img{transform:scale(1.07)}
+@media(prefers-reduced-motion:reduce){.artwork-game img{transition:none}}
+</style>
+<style id="jw-motion-v1">
+/* Jungwoo Ko / motion study 01. Scoped additions for this copy. */
+:root {
+  --paper:#fafaf8; --ink:#151619; --blue:#204eea; --muted:#535a63;
+  --rule:#dcdfdf; --fog:#fafaf8ed; --reel:cubic-bezier(.19,.9,.24,1);
+}
+:root[data-theme=night] {
+  --paper:#10151f; --panel:#1c2532; --ink:#f5f2eb;
+  --muted:#bac3d0; --blue:#98b7ff; --rule:#313944; --fog:#10151fed;
+}
+[data-theme=night] #hero-title span:last-child:after {
+  background:#ffbf73; box-shadow:0 0 .21em #ffbe6f52;
+}
+[data-theme=night] .hero-intro {color:#d2d6de}
+[data-theme=night] .award-list .award-prize {background:#3c3024;color:#ffd39b}
+[data-theme=night] .projects .artwork:not(.artwork-game) {filter:brightness(.88) saturate(.95)}
+[data-theme=night] ::selection {background:var(--blue);color:#10151f}
+.nav ul a {position:relative}
+.nav ul a:after {
+  content:""; position:absolute; bottom:4px; left:2px; right:2px; height:2px;
+  background:var(--blue); transform-origin:left; transform:scaleX(0); transition:transform .4s var(--reel);
+}
+.nav ul a:is(:hover,:focus-visible,[aria-current]):after {transform:scaleX(1)}
+.nav-contact .icon,.button .icon,.back .icon,.explore .icon,.bottom-nav .icon {transition:transform .42s var(--reel)}
+:is(.nav-contact,.button,.bottom-nav a):is(:focus-visible,:hover) .ArrowUpRight {transform:translate(2px,-2px)}
+:is(.back,.bottom-nav a):is(:focus-visible,:hover) .ArrowLeft {transform:translateX(-3px)}
+.explore:is(:focus-visible,:hover) .icon {transform:translateY(3px)}
+.stage:before {
+  content:""; pointer-events:none; position:absolute; top:38%; left:14%; width:71%; height:54%;
+  background:radial-gradient(ellipse closest-side,#545b7620,transparent);
+  transform:none;
+}
+[data-theme=night] .stage:before {background:radial-gradient(ellipse closest-side,#0009,transparent)}
+.desk-scene {translate:none;transform:none}
+.mx-screen,.mx-dust {pointer-events:none; position:absolute; inset:0}
+.mx-screen {
+  clip-path:polygon(45.6% 18.5%,62.5% 24%,61% 35%,44% 29.6%); mix-blend-mode:screen;
+}
+.mx-screen:after {
+  content:""; position:absolute; inset:15% 58% 60% 31%;
+  background:linear-gradient(105deg,transparent 14%,#f7fdff73 58%,transparent 80%);
+}
+.mx-dust {display:none}
+[data-theme=night] .mx-dust {display:block}
+.mx-dust i {
+  position:absolute; background:#ffde98; box-shadow:0 0 4px #ffbc55;
+  width:clamp(1px,.31cqw,3px);aspect-ratio:1;border-radius:50%;opacity:0
+}
+.section-heading .label {display:flex;align-items:center;gap:10px}
+.section-heading .label:before {
+  content:""; width:clamp(20px,2.8vw,45px); height:2px; background:var(--blue); transform-origin:left;
+}
+:is(.timeline li,.principle,.credential,.interest,.profile-history>div) {position:relative}
+:is(.timeline li,.principle,.credential,.interest,.profile-history>div):before {
+  content:"";position:absolute;top:-1px;left:0;right:0;height:2px;
+  background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .54s var(--reel);pointer-events:none;
+}
+:is(.timeline li,.principle,.credential,.interest,.profile-history>div):is(:hover,:focus-within):before {transform:scaleX(1)}
+.award-prize {position:relative;overflow:hidden}
+.award-prize svg {transition:transform .46s var(--reel)}
+.award-list li:hover svg {transform:rotate(-12deg) scale(1.05)}
+.award-prize:after {
+  content:"";position:absolute;inset:0;pointer-events:none;transform:translateX(-120%);
+  background:linear-gradient(110deg,transparent 32%,#ffffff95 50%,transparent 68%);
+}
+[data-theme=night] .award-prize:after {opacity:.42}
+#tedxinhau {--accent:#ef3928}
+#good-neighbors {--accent:#159358}
+#postal-service {--accent:#4379fa}
+.detail-header:after {
+  content:"";display:block;height:3px;width:clamp(44px,6vw,92px);margin-top:24px;
+  background:var(--accent,var(--blue));transform-origin:left;
+}
+@media(min-width:761px) {
+  .projects {grid-template-columns:repeat(2,minmax(0,1fr));row-gap:clamp(50px,5.2vw,80px)}
+  .projects .artwork {aspect-ratio:1.56}
+}
+.projects .artwork {width:100%;container-type:size;transition:transform .53s var(--reel),filter .5s}
+.project-card:is(:hover,:focus-visible) h3 {color:var(--blue)}
+.project-card:focus-visible .icon {transform:translate(3px,-3px)}
+.projects .artwork>:is(.spiral,.ticket,.sun,.envelope,.game-card-title) {
+  transition:transform .72s var(--ease),translate .58s var(--reel);
+}
+.projects .paper i {transform-origin:left}
+.projects .seal {transition:transform .65s var(--ease)}
+.project-card:is(:hover,:focus-visible) .seal {transform:rotate(58deg)}
+.projects .ticket:after {
+  content:"";position:absolute;left:6%;right:6%;top:78%;height:2px;background:#ff3a20;
+  box-shadow:0 0 8px 2px #ff3921aa;opacity:0;
+}
+/* Rain and lamps stay registered to the original illustration at any crop. */
+.mx-diner {
+  position:absolute;left:58%;top:50%;height:100%;width:177.777778cqh;
+  transform:translate(-58%,-50%) scale(1.015);pointer-events:none;
+}
+.projects .artwork-game .mx-diner img {transform:none}
+.mx-rain,.mx-lights {position:absolute;inset:0;opacity:0;transition:opacity .6s}
+.mx-rain {
+  clip-path:polygon(0 4%,32% 32%,32% 63%,0 75%);
+  mask-image:linear-gradient(90deg,#000 9%,transparent 9% 10%,#000 10% 19%,transparent 19% 20.6%,#000 20.6% 27%,transparent 27% 28.5%,#000 28.5%);
+}
+.mx-rain i {
+  position:absolute;top:3%;width:1px;background:linear-gradient(transparent,#ccdffc99);
+  border-radius:2px;
+}
+.mx-lights {
+  mix-blend-mode:screen;
+  background:radial-gradient(ellipse 8% 15% at 28.4% 14%,#ff962b99,transparent),
+    radial-gradient(ellipse 6% 13% at 36.9% 22%,#ffce68aa,transparent),
+    radial-gradient(ellipse 5% 11% at 41.3% 28%,#ff712877,transparent),
+    radial-gradient(ellipse 6% 11% at 61.4% 31%,#ffcc6b88,transparent);
+}
+@keyframes mx-dot {
+  0% {transform:translateY(-1.4em) scale(.35);opacity:0}
+  65% {transform:translateY(.02em) scale(1.16,.84);opacity:1}
+  83% {transform:translateY(-.085em) scale(.94,1.07)}
+  100% {transform:none}
+}
+@keyframes mx-glint {from {transform:translateX(-115%)} to {transform:translateX(115%)}}
+@keyframes mx-line {from {transform:scaleX(0)} to {transform:scaleX(1)}}
+@keyframes mx-screen {from {transform:none} to {transform:translateX(310%)}}
+@keyframes mx-speck {
+  0% {opacity:0;transform:none}
+  33% {opacity:.73}
+  73% {opacity:.24}
+  100% {opacity:0;transform:translate(2.8cqw,-9cqw)}
+}
+@keyframes mx-read {
+  0% {opacity:0;transform:translateY(-3cqmin)}
+  26%,72% {opacity:1}
+  100% {opacity:0;transform:translateY(14cqmin)}
+}
+@keyframes mx-blink {0%,39%,62%,100% {scale:1 1} 48%,53% {scale:1 .07}}
+@keyframes mx-drop {to {transform:translate(-3.8cqh,71cqh)}}
+@keyframes mx-glow {from {opacity:.48} to {opacity:.91}}
+@keyframes mx-open {from {opacity:.18;transform:translateY(10px) scale(.976)} to {opacity:1;transform:none}}
+@media (prefers-reduced-motion:no-preference) {
+  .mx-intro #hero-title span:last-child:after {animation:mx-dot .65s .5s var(--reel) backwards}
+  .desk-scene:has([data-prop=laptop]:is(:hover,:focus-visible)) .mx-screen:after {animation:mx-screen .85s ease-in-out both}
+  .mx-dust i {animation:mx-speck var(--t) var(--wait) linear infinite}
+  .mx-seen .label:before,.mx-visible .detail-header:after {animation:mx-line .75s .1s var(--reel) backwards}
+  .award-list .mx-seen .award-prize:after {animation:mx-glint .91s .36s ease-in-out}
+  .portfolio-lightbox[open] {animation:mx-open .36s var(--reel)}
+  .project-card:focus-visible .ticket {transform:rotate(-3deg) scale(1.07)}
+  .project-card:focus-visible .spiral {transform:rotate(32deg)}
+  .project-card:focus-visible .sun {transform:rotate(35deg) scale(1.08)}
+  .project-card:focus-visible .paper {transform:rotate(-12deg) translateY(-15%)}
+  .project-card:focus-visible .envelope {transform:rotate(5deg) translateY(14%)}
+  .project-card:is(:hover,:focus-visible,.mx-preview) .ticket:after {animation:mx-read .78s .15s ease both}
+  .project-card:is(:hover,:focus-visible,.mx-preview) .sun b:before {animation:mx-blink .72s ease}
+  .project-card:is(:hover,:focus-visible,.mx-preview) .paper i {animation:mx-line .4s .08s var(--reel) backwards}
+  .project-card:is(:hover,:focus-visible,.mx-preview) .paper i:nth-of-type(2) {animation-delay:.17s}
+  .project-card:is(:hover,:focus-visible,.mx-preview) .paper i:nth-of-type(3) {animation-delay:.26s}
+  .project-card:is(:hover,:focus-visible) .mx-diner {transform:translate(-58%,-50%) scale(1.065)}
+  .project-card:is(:hover,:focus-visible,.mx-preview) .mx-rain {opacity:.95}
+  .project-card:is(:hover,:focus-visible,.mx-preview) .mx-rain i {animation:mx-drop var(--t) var(--wait) linear infinite}
+  .project-card:is(:hover,:focus-visible,.mx-preview) .mx-lights {animation:mx-glow 1.72s ease-in-out infinite alternate}
+  @media (hover:hover) and (pointer:fine) {
+    .project-card.mx-tilt .artwork {transform:perspective(1050px) rotateX(var(--rx)) rotateY(var(--ry))}
+    .project-card.mx-tilt :is(.ticket,.envelope,.sun,.game-card-title) {translate:var(--fx) var(--fy)}
+    .project-card.mx-tilt .spiral {translate:calc(-1 * var(--fx)) calc(-1 * var(--fy))}
+  }
+}
+html.mx-paused .mx-screen:after,html.mx-paused :is(.mx-dust i,.mx-rain,.mx-lights) {opacity:0!important}
+html.mx-paused :is(.mx-dust i,.mx-rain i,.mx-lights,.paper i,.portfolio-lightbox[open]),
+html.mx-paused .ticket:after,html.mx-paused .sun b:before,html.mx-paused .award-prize:after,
+html.mx-paused .label:before,html.mx-paused .detail-header:after,html.mx-paused #hero-title span:last-child:after,
+html.mx-paused .mx-screen:after {animation:none!important}
+html.mx-paused :is(.ticket,.spiral,.envelope,.sun,.paper,.seal,.campaign-print,.mx-diner,.artwork-game img) {
+  transition:none!important
+}
+html.mx-paused .project-card:is(:hover,:focus-visible) .mx-diner {transform:translate(-58%,-50%) scale(1.015)}
+@media (prefers-reduced-motion:reduce) {
+  .mx-screen,.mx-dust,.mx-rain,.mx-lights {display:none!important}
+  .projects .artwork-game img {transform:scale(1.015)}
+  .project-card:hover .ticket {transform:rotate(-13deg)}
+  .project-card:hover .spiral {transform:rotate(9deg)}
+  .project-card:hover .sun {transform:rotate(10deg)}
+  .project-card:hover .envelope {transform:rotate(12deg) translateY(17%)}
+  .project-card:hover .paper {transform:rotate(-6deg)}
+  .project-card:hover .campaign-print {transform:rotate(-5deg)}
+  .project-card:hover .seal {transform:none}
+}
+html.mx-paused :is(.nav-contact .icon,.award-prize svg,.button .icon,
+  .explore .icon,.back .icon,.bottom-nav .icon,.desk-scene,.projects .artwork,.project-card .icon,
+  .ticket,.spiral,.envelope,.sun,.paper,.seal,.campaign-print,.mx-diner,.game-card-title),
+html.mx-paused .nav ul a:after,html.mx-paused .stage:before,
+html.mx-paused :is(.timeline li,.principle,.credential,.interest,.profile-history>div):before {transition:none!important}
+html.mx-paused .project-card:is(:hover,:focus-visible) .ticket {transform:rotate(-13deg)}
+html.mx-paused .project-card:is(:hover,:focus-visible) .spiral {transform:rotate(9deg)}
+html.mx-paused .project-card:is(:hover,:focus-visible) .sun {transform:rotate(10deg)}
+html.mx-paused .project-card:is(:hover,:focus-visible) .envelope {transform:rotate(12deg) translateY(17%)}
+html.mx-paused .project-card:is(:hover,:focus-visible) .paper {transform:rotate(-6deg)}
+html.mx-paused .project-card:is(:hover,:focus-visible) .campaign-print {transform:rotate(-5deg)}
+html.mx-paused .project-card:is(:hover,:focus-visible) .seal {transform:none}
+
+/* Motion polish v2: unified curve, award shimmer, yeouido-2008 HTS micro-motion */
+@media (prefers-reduced-motion:no-preference) {
+  .award-list li:is(:hover,:focus-within) .award-prize:after {
+    animation:mx-glint .88s var(--reel) both;
+  }
+  .award-prize {
+    transition:transform .42s var(--reel),box-shadow .42s var(--reel);
+  }
+  .award-list li:is(:hover,:focus-within) .award-prize {
+    transform:translateY(-1px);
+    box-shadow:0 6px 18px rgba(32,78,234,.14);
+  }
+  [data-theme=night] .award-list li:is(:hover,:focus-within) .award-prize {
+    box-shadow:0 6px 20px rgba(255,190,111,.18);
+  }
+  .artwork-yeouido .yd-dot {
+    animation:yd-pulse 2.2s ease-in-out infinite;
+  }
+  .artwork-yeouido:after {
+    content:"";position:absolute;inset:0;pointer-events:none;z-index:3;opacity:0;
+    background:linear-gradient(180deg,transparent 0%,rgba(143,184,236,.12) 50%,transparent 100%);
+    transform:translateY(-100%);
+  }
+  .project-card[data-project="yeouido-2008"]:is(:hover,:focus-visible,.mx-preview) .artwork-yeouido:after {
+    opacity:1;
+    animation:yd-scan 1.35s var(--reel) both;
+  }
+  .project-card[data-project="yeouido-2008"] .yd-bg {
+    transition:transform .78s var(--reel),translate .48s var(--reel);
+  }
+  .project-card[data-project="yeouido-2008"].mx-tilt .yd-bg {
+    translate:calc(-0.8 * var(--fx,0px)) calc(-0.8 * var(--fy,0px));
+  }
+}
+@keyframes yd-pulse {
+  0%,100% {opacity:1;transform:scale(1)}
+  50% {opacity:.42;transform:scale(.82)}
+}
+@keyframes yd-scan {
+  from {transform:translateY(-100%)}
+  to {transform:translateY(100%)}
+}
+html.mx-paused .artwork-yeouido .yd-dot,
+html.mx-paused .artwork-yeouido:after,
+html.mx-paused .award-prize:after {animation:none!important}
+html.mx-paused .award-prize,
+html.mx-paused .artwork-yeouido .yd-bg {transition:none!important}
+</style>
+<style id="jw-exhibits-css">
+/* Inha safety project */
+.flow-entry{margin-top:8px}
+.flow-launch,.flow-toggle,.flow-close,.flow-view{font:inherit;letter-spacing:inherit;color:inherit}
+.flow-launch{width:100%;min-height:96px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;text-align:left;gap:18px;border-radius:15px;padding:20px 24px;background:#ecf1ff;transition:background .25s}
+.flow-launch:hover,.flow-launch[aria-expanded=true]{background:#e4ebff}
+[data-theme=night] .flow-launch{background:#19263c}
+[data-theme=night] .flow-launch:hover{background:#1f3050}
+.flow-launch strong{display:block;line-height:1.35;font-weight:720;font-size:clamp(18px,1.5vw,23px)}
+.flow-launch small,.flow-base{font-size:14px;color:var(--muted)}
+.flow-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:50%;background:var(--blue);color:var(--paper)}
+.flow-icon svg{width:55%}
+.flow-expand{display:flex;align-items:center;gap:9px;color:var(--blue);font-size:15px;font-weight:650}
+.flow-expand svg{width:18px;transition:transform .32s var(--reel)}
+.flow-launch[aria-expanded=true] .flow-expand svg{transform:rotate(180deg)}
+#inha-flow,#jw-show{scroll-margin-top:24px}
+.flow-top{display:flex;align-items:end;justify-content:space-between;gap:22px;margin:48px 0 24px}
+#flow-title{font-size:clamp(26px,2.7vw,44px);letter-spacing:-.045em;line-height:1.23;margin:10px 0 13px}
+.flow-lead,.flow-facts p{color:var(--muted);line-height:1.68;font-size:clamp(15px,1.22vw,18px);font-weight:450}
+.flow-lead{max-width:38em}
+.flow-toggle{display:flex;align-items:center;justify-content:center;gap:11px;border:1px solid var(--rule);font-size:16px;font-weight:670;line-height:1.2;padding:13px 19px;border-radius:32px;background:var(--panel);flex:none;min-width:165px}
+.flow-toggle[aria-pressed=true]{background:#194add;border-color:#194add;color:white}
+.flow-toggle:hover{border-color:var(--blue)}
+.flow-switch{border-radius:99px;width:35px;height:21px;display:block;padding:3px;background:#999fab}
+.flow-switch:before{content:"";width:15px;height:15px;display:block;border-radius:50%;background:white;transition:transform .32s var(--reel)}
+.flow-toggle[aria-pressed=true] .flow-switch{background:#93fadb}
+.flow-toggle[aria-pressed=true] .flow-switch:before{transform:translateX(14px);background:#103770}
+.flow-board{border-radius:19px;overflow:hidden;background:#101e31;background-image:radial-gradient(ellipse at 68% 50%,#1b374d 0,transparent 66%);color:#f5f7ff;position:relative;padding:clamp(14px,2.65vw,38px);isolation:isolate}
+.flow-head,.flow-key,.flow-base{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.flow-head{font-size:clamp(14px,1.3vw,19px)}
+.flow-head>span{color:#c0cfdf;letter-spacing:.07em;font:500 .9em/1.4 Consolas,monospace}
+.flow-head strong{display:flex;align-items:center;gap:9px;font-weight:650}
+.flow-head i,.flow-key span:before{display:inline-block;width:9px;height:9px;border-radius:50%;background:#ffba76}
+.guided .flow-head i{background:#6cf2c5;box-shadow:0 0 14px #34f3ad}
+.flow-diagram{max-width:1000px;margin:8px auto 18px}
+.flow-diagram svg{width:100%;height:auto;overflow:visible;font-family:var(--sans)}
+.flow-key{gap:16px;font-size:14px}
+.flow-key span:before{content:"";margin-right:7px}
+.flow-key span+span:before{background:#85c2ff}
+.flow-key small{margin-left:auto;color:#b4c7dd;font-size:13px}
+.flow-state{font-weight:600;font-size:clamp(16px,1.45vw,21px);letter-spacing:-.035em;margin:18px 0 32px;line-height:1.55}
+.flow-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:4%;margin:38px 0}
+.flow-facts>div{padding-top:20px;border-top:1px solid var(--rule)}
+.flow-facts span{display:block;color:var(--muted);font-size:15px;font-weight:570}
+.flow-facts strong{display:block;font-size:clamp(24px,2.5vw,40px);letter-spacing:-.045em;line-height:1.3;margin:7px 0;color:var(--blue);font-variant-numeric:tabular-nums}
+.flow-facts small{font-size:.6em}
+.flow-base{margin-top:18px;line-height:1.6}
+.flow-close{padding:10px 0 10px 12px;font-weight:620}
+.flow-compare{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.flow-compare figure img{display:block;width:100%;border-radius:12px}
+.flow-compare figcaption{font-size:14px;margin-top:8px;color:var(--muted)}
+.flow-compare figure{transition:opacity .4s}
+.flow-compare strong{color:var(--ink);margin-right:7px}
+#inha-flow:not(.guided) .flow-compare figure:first-child img,.guided .flow-compare figure:last-child img{outline:2px solid var(--blue);outline-offset:3px}
+@media(max-width:760px){
+  .flow-launch{grid-template-columns:1fr auto;gap:10px;padding:18px 16px}
+  .flow-launch strong{font-size:17px}
+  .flow-launch small,.flow-base{font-size:12px}
+  .flow-icon{display:none}
+  .flow-expand{font-size:13px;grid-column:1/-1}
+  .flow-top{display:block;margin:34px 0 16px}
+  .flow-toggle{margin-top:18px;width:100%}
+  .flow-facts,.flow-compare{grid-template-columns:1fr;gap:22px}
+  .flow-facts{margin:28px 0 32px}
+  .flow-facts>div{padding-top:14px}
+  .flow-diagram{margin:15px -7px}
+  .flow-key{font-size:12px;gap:5px 12px}
+  .flow-key small{margin:0;font-size:11px;flex-basis:100%}
+  .flow-key span:before{width:7px;height:7px;margin-right:5px}
+  .flow-base{gap:0}
+  .flow-close{font-size:13px}
+}
+
+.fp-after {opacity:0}
+.guided .fp-after{opacity:1}
+.guided .fp-before{opacity:0}
+.fp-before,.fp-after{transition:opacity .44s}
+.fp-draw{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .88s var(--reel)}
+.guided .fp-draw{stroke-dashoffset:0}
+.fp-person{transform:var(--from);transition:transform .92s var(--reel) var(--lag)}
+.guided .fp-person{transform:var(--to)}
+.flow-diagram .fp-after text,.flow-diagram .fp-before text{paint-order:stroke;stroke:#152638;stroke-width:3}
+@media(max-width:640px){.flow-diagram text{font-size:26px}.flow-diagram .fp-after text,.flow-diagram .fp-before text{font-size:24px}}
+#inha-flow .fp-person{will-change:transform}
+</style>
+<style id="jw-perf-css">
+/* Render isolation & offstage animation pause */
+.projects .artwork,.room{contain:layout style paint}
+.desk-scene.jw-offstage .room :is(.mist i,.mx-dust i,.mail-signal),
+.artwork-game.jw-offstage :is(.mx-lights,.mx-rain i),
+.artwork-yeouido.jw-offstage :is(.yd-dot,.yd-scan){animation-play-state:paused!important}
+.project-card.mx-tilt .artwork{will-change:transform}
+.project-card.mx-tilt :is(.ticket,.envelope,.sun,.game-card-title,.spiral,.yd-bg){will-change:transform,translate}
+.room .swivel img[data-sheet]{width:100%;height:100%;max-width:none}
+.room .swivel .seat-cache{display:block;position:absolute;inset:0;transition:opacity .53s ease;pointer-events:none}
+</style>
+</head><body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+<nav aria-label="주 메뉴" class="shell nav">
+<a class="brand" href="#main"><svg aria-hidden="true" class="mark" fill="currentColor" viewbox="-20 -20 40 40"><path d="M-2 -19H3L1 0H-2Z" transform="rotate(0)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(30)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(60)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(90)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(120)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(150)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(180)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(210)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(240)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(270)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(300)"></path><path d="M-2 -19H3L1 0H-2Z" transform="rotate(330)"></path></svg>고정우</a>
+<ul><li><a href="#projects">프로젝트</a></li><li><a href="#about">소개</a></li><li><a href="#experience">경험</a></li></ul>
+<a class="nav-contact" href="#contact">연락하기 <svg aria-hidden="true" class="icon ArrowUpRight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+</nav></header>
+<main class="shell" id="main" tabindex="-1">
+<section aria-labelledby="hero-title" class="hero">
+<div class="identity">
+<div class="edition" lang="en"><i></i> PORTFOLIO   2026</div>
+<h1 id="hero-title" lang="en"><span>Jungwoo</span> <span>Ko</span></h1>
+<p class="hero-intro">인하대학교 경영융합학부 고정우입니다.</p>
+<p class="hero-intro">기획과 디자인을 잇고, 데이터로 문제를 풀어갑니다.</p>
+</div>
+<div class="stage">
+<div aria-label="공부하다 잠시 비운 책상. 전등으로 야간 모드를 바꾸고 의자를 돌려 보세요." class="desk-scene" role="group">
+<div aria-hidden="true" class="room">
+<img alt="" class="plate day" draggable="false" fetchpriority="high" height="1272" src="images/studio-desk-day.webp" width="1236"/>
+<img alt="" class="plate dusk" draggable="false" height="1272" src="images/studio-desk-night.webp" width="1236"/>
+<div class="pool"></div><div class="beam"></div>
+<div class="swivel">
+<img alt="" class="day" draggable="false" height="4032" src="images/studio-swivel-day.webp" width="3920"/>
+<img alt="" class="dusk" draggable="false" height="4032" src="images/studio-swivel-night.webp" width="3920"/>
+</div>
+<div class="mist"><i></i><i></i><i></i></div>
+<span class="mail-signal"></span>
+</div>
+<button aria-label="전등으로 야간 모드 전환" aria-pressed="false" class="hit" data-prop="lamp" type="button"></button>
+<button aria-label="의자 한 바퀴 돌리기" class="hit" data-prop="chair" type="button"></button>
+<button aria-controls="desk-pop" aria-expanded="false" aria-label="노트북 메일 알림 보기" class="hit" data-prop="laptop" type="button"></button>
+<button aria-controls="desk-pop" aria-expanded="false" aria-label="필기 노트 읽기" class="hit" data-prop="notes" type="button"></button>
+<button aria-controls="desk-pop" aria-expanded="false" aria-label="책에 꽂힌 메모 보기" class="hit" data-prop="books" type="button"></button>
+<button aria-label="커피 잔에서 김 피어오르기" class="hit" data-prop="mug" type="button"></button>
+<span aria-hidden="true" class="desk-tip"></span>
+<div aria-label="책상 알림" class="desk-pop" hidden="" id="desk-pop" role="region">
+<button aria-label="말풍선 닫기" class="dismiss" type="button"><svg aria-hidden="true" height="18" viewbox="0 0 20 20" width="18"><path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-linecap="round" stroke-width="1.8"></path></svg></button>
+<div class="pop-content" data-for="laptop"><small><svg aria-hidden="true" fill="none" height="17" stroke="currentColor" stroke-width="1.6" viewbox="0 0 20 20" width="17"><rect height="13" rx="2" width="18" x="1" y="4"></rect><path d="M2 5l8 6 8-6"></path></svg>새 메일 1통</small><strong>정우님, 같이 프로젝트 해볼까요?</strong><a href="mailto:kjw050900@naver.com">정우에게 메일 쓰기 ↗</a></div>
+<div class="pop-content" data-for="books"><small>책갈피에 적어 둔 질문</small><strong>맨 뒷자리에서도 강연 제목이 잘 보일까?</strong><a href="projects/tedxinhau/index.html">TEDxInhaU 작업 보기 ↗</a></div>
+<div class="pop-content" data-for="notes"><small>아이디어 노트</small><strong>배송이 늦은 지역은 반품도 많을까?</strong><a href="#skills">공부 중인 분야 보기 ↓</a></div>
+</div>
+<span aria-live="polite" class="desk-a11y"></span>
+</div>
+</div>
+<a class="explore" href="#projects"><span><svg aria-hidden="true" class="icon ArrowDown" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg></span>프로젝트 보기</a>
+<div aria-label="책상 애니메이션" class="controls" role="group"><span class="try"><svg aria-hidden="true" fill="none" height="21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="21"><path d="M9 9l12 5-5 1.4L14 21zM5 4l1.6 1.7M3 10h2M10 3v2m4 1 1.6-1.6M6 14l-1.6 1.6"></path></svg>전등과 의자를 눌러 보세요</span><button aria-label="재생 정지" class="pause" title="재생 정지"><svg aria-hidden="true" class="icon Pause" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><rect height="18" rx="1" width="5" x="14" y="3"></rect><rect height="18" rx="1" width="5" x="5" y="3"></rect></svg><svg aria-hidden="true" class="icon Play" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></button></div></section><section aria-labelledby="projects-title" class="section" id="projects">
+<div class="section-heading"><h2 id="projects-title" lang="en">Selected Work</h2><span class="label">프로젝트</span></div>
+<div class="projects">
+<a class="project-card" href="projects/tedxinhau/index.html">
+<div aria-hidden="true" class="artwork artwork-tedx"><div class="spiral"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><i style="--n:10"></i><i style="--n:11"></i><i style="--n:12"></i><i style="--n:13"></i><i style="--n:14"></i><i style="--n:15"></i><i style="--n:16"></i><i style="--n:17"></i><i style="--n:18"></i><i style="--n:19"></i><i style="--n:20"></i><i style="--n:21"></i><i style="--n:22"></i><i style="--n:23"></i><i style="--n:24"></i><i style="--n:25"></i><i style="--n:26"></i><i style="--n:27"></i><i style="--n:28"></i><i style="--n:29"></i><i style="--n:30"></i></div><div class="ticket"><span>TED<sup>x</sup><em>InhaU</em></span><b>결<span>.</span></b><small>그렇게 내가 된 것</small><i></i></div></div>
+<div class="project-copy"><p class="kicker">교내 중앙동아리<span aria-hidden="true"> · </span>콘텐츠디자인팀</p><h3>TEDxInhaU <svg aria-hidden="true" class="icon ArrowUpRight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></h3><p>23기 「고백」과 23.5기 「결」의 인쇄물·굿즈·현수막·쿠폰북 및 SNS 콘텐츠를 디자인했습니다.</p></div>
+</a>
+<a class="project-card" href="projects/good-neighbors/index.html">
+<div aria-hidden="true" class="artwork artwork-campaign"><div class="sun"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i><i style="--n:7"></i><i style="--n:8"></i><i style="--n:9"></i><b></b></div><div class="campaign-print">굿.크.크<small>Good Neighbors</small></div></div>
+<div class="project-copy"><p class="kicker">대외활동 프로젝트<span aria-hidden="true"> · </span>캠페인 기획 및 제작</p><h3>굿네이버스 굿.크.크 캠페인 1기 <svg aria-hidden="true" class="icon ArrowUpRight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></h3><p>결식아동 지원 캠페인을 기획하고 실제 공익 카드뉴스와 홍보 콘텐츠를 제작했습니다.</p></div>
+</a>
+<a class="project-card" href="projects/postal-service/index.html">
+<div aria-hidden="true" class="artwork artwork-public"><div class="envelope"><div class="paper"><b>POST</b><i></i><i></i><i></i></div><div class="flap"></div><div class="seal">✳</div></div></div>
+<div class="project-copy"><p class="kicker">공공서비스 · 국민참여단</p><h3>우체국 민원 개선 국민참여단 <svg aria-hidden="true" class="icon ArrowUpRight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></h3><p>우체국 민원 개선 국민참여단 참여위원으로 활동하며, 소포 접수와 배송 과정에서 이용자가 겪는 불편을 살피고 있습니다.</p></div>
+</a>
+<a class="project-card" href="projects/offmenu-diner/index.html">
+<div aria-hidden="true" class="artwork artwork-game" style="position:relative;overflow:hidden;background:#24170e"><img alt="" src="projects/offmenu-diner/cover.webp" loading="lazy" style="display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .5s ease"><span style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,9,5,.82),rgba(15,9,5,.08) 78%);pointer-events:none"></span><span style="font-family:Galmuri11,'NeoDunggeunmo','DungGeunMo','GulimChe',monospace;position:absolute;left:7%;bottom:12%;color:#ffe7bb;text-shadow:0 2px 8px #150b06;font-weight:750;font-size:clamp(19px,2.5vw,30px);letter-spacing:-.05em;line-height:1.15">메뉴판에<br>없는 주문</span></div>
+<div class="project-copy"><p class="kicker">개인 게임 프로젝트<span aria-hidden="true"> · </span>인터랙티브 디자인</p><h3>메뉴판에 없는 주문 <svg aria-hidden="true" class="icon ArrowUpRight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></h3><p>2002년 구로동 심야식당을 배경으로, 손님의 대화와 선택을 통해 이야기를 풀어가는 픽셀아트 추리·요리 내러티브 게임을 기획했습니다.</p></div>
+</a>
+<a class="project-card" data-project="yeouido-2008" href="projects/yeouido-2008/index.html">
+<div aria-hidden="true" class="artwork artwork-yeouido">
+  <img class="yd-bg" src="projects/yeouido-2008/cover.webp" decoding="async" loading="lazy" alt="">
+  <span class="yd-shade"></span>
+  <div class="yd-frame">
+    <div class="yd-bar">
+      <span class="yd-bar-l"><i class="yd-dot"></i><span>[0000] 여의도 2008 : 검은 가을 — KRX 실전 장세 터미널</span></span>
+      <span class="yd-winbtns"><i>_</i><i>□</i><i>×</i></span>
+    </div>
+    <div class="yd-main">
+      <div>
+        <div class="yd-meta"><span class="yd-badge">KRX 2008 LIVE</span><span>주식·생존 시뮬레이션</span><span>·</span><span>6막 48턴</span></div>
+        <div class="yd-title">여의도 <span>2008</span></div>
+        <p class="yd-sub">서브프라임 경색 · 환율 급등 · 리먼 쇼크 · 한·미 통화스와프 반전</p>
+      </div>
+      <div class="yd-chart-panel">
+        <div class="yd-chart-head"><strong>KOSPI 2008</strong><span class="yd-dn">1,852.4 → 892.1 (-51.8%)</span></div>
+        <svg class="yd-chart-svg" viewBox="0 0 320 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 24H320M0 48H320M0 72H320" stroke="#c3c8cf" stroke-width="1"/>
+          <path d="M8 20L34 26L58 18L84 32L112 29L138 42L166 56L194 48L222 70L248 84L266 78L292 60L314 54" stroke="#1650a6" stroke-width="2.4" stroke-linejoin="round"/>
+          <circle cx="248" cy="84" r="3.5" fill="#d12020"/>
+          <line x1="248" y1="8" x2="248" y2="88" stroke="#d12020" stroke-width="1" stroke-dasharray="3 3"/>
+          <rect x="206" y="6" width="84" height="16" fill="#7f2323"/>
+          <text x="248" y="17" fill="#fff" font-size="8.5" font-family="IBM Plex Mono,monospace" text-anchor="middle">2008.10.24 892</text>
+        </svg>
+      </div>
+    </div>
+    <div class="yd-strip">
+      <span><b>KOSPI</b><span class="dn">1,852.4</span></span>
+      <span><b>USD/KRW</b><span class="up">945.0</span></span>
+      <span><b>기준금리</b>5.00%</span>
+      <span><b>화면</b>[0100] 매매데스크 · [0500] 위기기록 · [0810] 메신저</span>
+    </div>
+  </div>
+</div>
+<div class="project-copy"><p class="kicker">개인 게임 프로젝트<span aria-hidden="true"> · </span>금융 시뮬레이션 UI</p><h3>여의도 2008 <svg aria-hidden="true" class="icon ArrowUpRight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></h3><p>2008년 글로벌 금융위기 장세를 배경으로, 코스피 급락과 환율 급등 속에서 살아남는 KRX 실전 HTS 터미널형 주식·생존 시뮬레이션을 제작했습니다.</p></div>
+</a>
+<a class="project-card" data-project="economy" href="projects/economy/index.html">
+<div class="artwork artwork-economy" aria-hidden="true"><span class="ec-covers"><span class="ec-cover"><img width="520" height="650" loading="lazy" decoding="async" alt="" src="projects/economy/dining.webp"></span><span class="ec-cover"><img width="520" height="650" loading="lazy" decoding="async" alt="" src="projects/economy/household.webp"></span><span class="ec-cover"><img width="520" height="650" loading="lazy" decoding="async" alt="" src="projects/economy/mobile.webp"></span><span class="ec-cover"><img width="520" height="650" loading="lazy" decoding="async" alt="" src="projects/economy/snacks.webp"></span></span></div>
+<div class="project-copy"><p class="kicker">개인 프로젝트<span aria-hidden="true"> · </span>인스타그램 콘텐츠 디자인</p><h3>경제뉴스 카드뉴스 <svg aria-hidden="true" class="icon ArrowUpRight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></h3><p>서울 외식비, 1인 가구 생활비, 모바일 쇼핑, 편의점 간식에 관한 통계를 인스타그램 카드뉴스 4편으로 풀어냈습니다.</p></div>
+</a>
+</div>
+</section><section aria-labelledby="about-title" class="section about" id="about">
+<div class="section-heading"><h2 id="about-title" lang="en">About Me</h2><span class="label">소개</span></div>
+<div class="bio"><figure class="profile-card">
+<img alt="고정우의 프로필 사진" fetchpriority="high" height="1062" src="images/portrait.jpg" width="826"/>
+</figure><div><h3>고정우 <small>高政佑</small></h3><dl aria-label="이력" class="profile-history">
+<div><dt>출생</dt><dd><span class="profile-period"><time datetime="2004-05-09">2004.05.09</time></span><span>대한민국, 천안 출생</span></dd></div>
+<div><dt>졸업</dt><dd><span class="profile-period"><time datetime="2023-02">2023.02</time></span><span>의왕시 우성고등학교</span></dd></div>
+<div><dt>복무</dt><dd><span class="profile-period"><time datetime="2024-04">2024.04</time>–<time datetime="2026-01">2026.01</time></span><span>대한민국 공군</span></dd></div>
+<div><dt>재학</dt><dd><span class="profile-period"><time datetime="2026-03">2026.03</time>–현재</span><span>인하대학교 경영융합학부</span></dd></div>
+<div class="lang-row">
+<dt>언어</dt>
+<dd>
+<div aria-label="언어 능력" class="lang-badges">
+<span class="lang-badge">한국어 <b>원어민</b></span>
+<span class="lang-badge">영어 <b>상</b></span>
+<span class="lang-badge">일본어 <b>상</b></span>
+</div>
+</dd>
+</div>
+</dl></div></div><div class="principles">
+<article class="principle"><h3>보는 사람부터 생각합니다</h3><p>강연 포스터를 현수막으로 옮길 때, 멀리서도 먼저 읽혀야 하는 정보가 무엇인지 고민했습니다. 같은 내용도 어디서 어떻게 읽히느냐에 따라 전달 방식이 달라집니다.</p></article>
+<article class="principle"><h3>팀과 함께 의견을 좁혀 갑니다</h3><p>강연회 홍보물은 팀원들과 시안을 비교하며 다듬었습니다. 굿네이버스 캠페인에서는 사람들이 결식 아동을 돕는 방법을 쉽게 이해할 수 있도록 참여 절차를 정리했습니다.</p></article>
+<article class="principle"><h3>궁금한 건 직접 써 봅니다</h3><p>Python으로 데이터를 정리하고 시각화하는 과정을 배우고 있습니다. AI도 아이디어를 구체화하고 작업 방식을 비교해 보는 데 적극 활용합니다.</p></article>
+</div>
+</section><section aria-labelledby="experience-title" class="section experience" id="experience">
+<div class="section-heading"><h2 id="experience-title" lang="en">Experience</h2><span class="label">경험</span></div>
+<ol class="timeline">
+<li><p class="when">2026.11–2027.10</p><div><h3>우체국 민원 개선 국민참여단</h3><p class="meta">우체국물류지원단 · 참여위원</p><p>우체국 소포 이용자가 겪는 불편을 살피고 민원 처리 절차의 개선 방안을 논의하는 참여위원으로 활동 중입니다.</p></div><img alt="" class="activity-logo" height="44" loading="lazy" src="images/postal-logistics.jpg" width="112"/></li>
+<li><p class="when">2026.09–2026.10</p><div><h3>굿네이버스 캠페인</h3><p class="meta">굿네이버스 캠페인 B팀 · 팀원</p><p>굿.크.크 서포터즈 1기 B팀에서 결식아동 지원 캠페인을 기획하고 카드뉴스 디자인 및 발표 준비에 참여했습니다.</p></div><img alt="" class="activity-logo" height="44" loading="lazy" src="images/good-neighbors.png" width="112"/></li>
+<li><p class="when">2026.08</p><div><h3>POLA 안전점검단</h3><p class="meta">우체국물류지원단 · B조</p><p>우체국 안양 우편집중국의 물류 현황을 점검하고, 안전 위반 사항 등을 확인·검사했습니다.</p></div><img alt="" class="activity-logo" height="44" loading="lazy" src="images/postal-logistics.jpg" width="112"/></li>
+<li><p class="when">2026.03–</p><div><h3>TEDxInhaU</h3><p class="meta">TEDxInhaU · 콘텐츠디자인팀</p><p>23기 「고백」 및 23.5기 「결 : 그렇게 내가 된 것」의 포스터·티켓·굿즈·현수막·제휴 쿠폰북·단체복·홍보부스 및 SNS 콘텐츠 제작에 참여했습니다.</p></div><img alt="" class="activity-logo tedx-logo" height="44" loading="lazy" src="images/tedxinhau.png" width="112"/></li>
+<li><p class="when">2026.03–현재</p><div><h3>인하대학교</h3><p class="meta">경영융합학부 · 재학</p><p>경영과 비즈니스 모델을 공부하며 데이터 분석에도 관심을 넓히고 있습니다.</p></div><img alt="" class="activity-logo" height="44" loading="lazy" src="images/inha-university.png" width="112"/></li>
+<li><p class="when">2024.04–2026.01</p><div><h3>대한민국 공군</h3><p class="meta">공군 제15특수임무비행단 · 군사경찰 · 병장 만기 전역</p><p>군사경찰대대, 정문 조장, Seoul ADEX 2025 - 제76주년 국군의 날 및 해외 귀빈 경호 수행.</p></div><img alt="" class="activity-logo" height="44" loading="lazy" src="images/rokaf.png" width="112"/></li>
+</ol>
+</section>
+<section aria-labelledby="awards-title" class="section awards" id="awards">
+<div class="section-heading"><h2 id="awards-title" lang="en">Awards</h2><span class="label">수상</span></div>
+<ol class="timeline award-list">
+<li>
+<p class="when">2026.12.18</p>
+<div><h3>인하대학교 주제탐구 경진대회</h3></div>
+<div class="award-prize">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="20"><path d="M6.5 3h11v5c0 4-2 7-5.5 7S6.5 12 6.5 8ZM6.5 5H2v2c0 3.3 2 5 5.4 5m10.1-7H22v2c0 3.3-2 5-5.4 5M12 15v4m-4 2h8M10 19h4"></path></svg>
+<p>대상 수상</p>
+</div>
+</li>
+</ol>
+<div class="flow-entry">
+  <button class="flow-launch" aria-expanded="false" aria-controls="inha-flow" type="button">
+    <span class="flow-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 24h8a4 4 0 0 0 4-4v-9a4 4 0 0 1 4-4h6m-5-5 5 5-5 5M5 7h2a4 4 0 0 1 4 4v2m11 11h5m-5-5 5 5-5 5"/></svg></span>
+    <span><strong>60주년기념관 엘리베이터 대기 동선 개선안</strong><small>인하로안전단 · 고정우, 김태민</small></span>
+    <span class="flow-expand"><span>동선 비교하기</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7l6 6 6-6"/></svg></span>
+  </button>
+</div>
+<div id="inha-flow" hidden role="region" aria-labelledby="flow-title">
+  <div class="flow-top">
+    <div><p class="kicker">인하대학교 60주년기념관 1층</p>
+      <h3 id="flow-title">오전 10시 20분, 계단으로 가는 길</h3>
+      <p class="flow-lead">수업이 바뀌는 시간, 엘리베이터를 기다리는 줄이 출입구 앞까지 늘어섭니다. 바닥에 줄을 설 위치를 비추면 어떻게 달라질까요?</p>
+    </div>
+    <button type="button" class="flow-toggle" aria-pressed="false" aria-controls="flow-scene" aria-label="바닥 유도선"><span class="flow-switch" aria-hidden="true"></span><span>유도선 켜기</span></button>
+  </div>
+  <div class="flow-board" id="flow-scene">
+    <div class="flow-head"><strong><i></i><span>기존 동선</span></strong><span>1F &nbsp; / &nbsp; 10:20</span></div>
+    <div class="flow-diagram"><svg viewBox="0 0 840 406" role="img" aria-labelledby="route-title route-desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="route-title">60주년기념관 1층 로비 동선 모식도</title>
+  <desc id="route-desc">엘리베이터 대기줄이 출입구에서 중앙 계단으로 향하는 보행 동선과 교차합니다.</desc>
+  <defs>
+    <pattern id="floor-grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 32V0H32" fill="none" stroke="#60849d" stroke-opacity=".2" stroke-width="1.2"/></pattern>
+    <pattern id="stair-lines" width="95" height="11" patternUnits="userSpaceOnUse"><path d="M0 1H95" stroke="#7290ae" stroke-width="1.4"/></pattern>
+    <linearGradient id="flow-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#57ffd5" stop-opacity="0"/><stop offset="1" stop-color="#57ffd5" stop-opacity=".2"/></linearGradient>
+    <g id="queue-icon"><ellipse cy="2" rx="10.4" ry="6" fill="#eba05d" stroke="#281e1b" stroke-width="1.4"/><circle cy="-.5" r="6.9" fill="#ffd197" stroke="#996139" stroke-width="1.2"/></g>
+    <g id="walk-icon"><ellipse cy="2" rx="7" ry="11" fill="#5196f6" stroke="#102c47" stroke-width="1.3"/><circle r="7" fill="#a6d9ff" stroke="#305e9b" stroke-width="1.4"/></g>
+  </defs>
+  <g fill="#132336" stroke="#51728e" stroke-width="2" stroke-linejoin="round">
+    <path d="M20 32H497V9H671V32H820V337H712V361H545V337H20Z" fill="url(#floor-grid)"/>
+    <path d="M20 32H497V112H20Z M671 32H820V112H671Z" fill="#1c3045"/>
+    <path d="M162 32V112M320 32V112M671 80H820" fill="none"/>
+    <path d="M20 336H545M707 336H820M545 336V361H581 M681 361H712V336" fill="none" stroke="#7592ad" stroke-width="4"/>
+    <rect x="20" y="112" width="798" height="224" fill="url(#floor-grid)" stroke="none" opacity=".48"/>
+    <rect x="224" y="261" width="170" height="76" fill="#20374f"/>
+    <rect x="230" y="266" width="69" height="70" fill="url(#stair-lines)" stroke="none"/>
+    <rect x="314" y="266" width="73" height="70" fill="url(#stair-lines)" stroke="none"/>
+    <path d="M266 320v-43m-9 9 9-9 9 9m74-9v43m-9-9 9 9 9-9" fill="none" stroke="#b7cfe3" stroke-width="2.6"/>
+    <path d="M520 88V52H561V88ZM605 88V52H646V88Z" fill="#446078" stroke="#90a8c4"/>
+    <path d="M540 52V88M625 52V88" stroke="#b4cadf"/>
+  </g>
+  <g fill="#d3deef" font-size="22" font-weight="650" text-anchor="middle">
+    <text x="238" y="79" fill="#b4cadb" stroke="#1c3045" stroke-width="9" paint-order="stroke">강의실</text>
+    <text x="585" y="37">엘리베이터</text>
+    <text x="309" y="372">중앙 계단</text><text x="630" y="397">출입구</text>
+  </g>
+  <g class="fp-after">
+    <path d="M102 150H505L582 121V92" stroke="#46f0c2" stroke-width="45" opacity=".11" fill="none" stroke-linejoin="round"/>
+    <path d="M102 165H505L599 131V95" fill="none" stroke="#75fad3" stroke-width="3.5" class="fp-draw" pathLength="1"/>
+    <path d="M105 124V175M197 157l11 8-11 8m141-16 11 8-11 8m133-16 11 8-11 8" stroke="#87fedd" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M157 70L61 170H147L157 70" fill="url(#flow-shine)"/>
+    <text x="105" y="205" font-size="22" font-weight="700" fill="#86ffde" text-anchor="middle">대기 시작</text>
+  </g>
+  <path d="M633 359V250Q633 218 601 218H337Q306 218 306 249V255" class="fp-lane" stroke="#4aafff" stroke-linecap="round" fill="none" stroke-width="40" opacity=".12"/>
+  <path id="fp-walk-path" d="M633 359V250Q633 218 601 218H337Q306 218 306 249V255" fill="none" stroke="#85c6ff" stroke-dasharray="9 8" stroke-width="2.7" opacity=".86"/>
+  <path d="M623 311l10-11 10 11m-108-102-11 9 11 9m-130-18-11 9 11 9m-108 20 9 9 9-9" stroke="#a8d7ff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <g class="fp-before">
+    <path d="M106 232L350 238 470 252 591 248Q625 247 617 196L584 101" fill="none" stroke="#ffbc71" stroke-width="48" stroke-opacity=".12" stroke-linejoin="round" stroke-linecap="round"/>
+    <ellipse cx="610" cy="236" rx="63" ry="60" fill="#ed6045" fill-opacity=".2" stroke="#ff8968" stroke-width="2.5" stroke-dasharray="6 5"/>
+    <path d="M659 193L690 160H799" fill="none" stroke="#ff9a7d" stroke-width="2"/>
+    <text x="744" y="151" fill="#ffac92" font-size="22" font-weight="670" text-anchor="middle">동선 교차</text>
+  </g>
+  <g class="fp-after">
+    <path d="M644 203L690 160H799" fill="none" stroke="#77f6cd" stroke-width="2"/>
+    <text x="744" y="151" fill="#80fad2" font-size="22" font-weight="670" text-anchor="middle">통로 확보</text>
+  </g>
+  <g class="fp-queue"><g class="fp-person" style="--from:translate(97px,233px);--to:translate(116px,146px);--lag:351ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(122px,225px);--to:translate(133.65px,146px);--lag:338ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(147px,238px);--to:translate(151.3px,146px);--lag:325ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(171px,231px);--to:translate(168.95px,146px);--lag:312ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(196px,242px);--to:translate(186.6px,146px);--lag:299ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(221px,225px);--to:translate(204.25px,146px);--lag:286ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(246px,236px);--to:translate(221.89999999999998px,146px);--lag:273ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(270px,243px);--to:translate(239.54999999999998px,146px);--lag:260ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(297px,230px);--to:translate(257.2px,146px);--lag:247ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(326px,237px);--to:translate(274.85px,146px);--lag:234ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(351px,244px);--to:translate(292.5px,146px);--lag:221ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(376px,232px);--to:translate(310.15px,146px);--lag:208ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(399px,246px);--to:translate(327.79999999999995px,146px);--lag:195ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(424px,258px);--to:translate(345.45px,146px);--lag:182ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(448px,244px);--to:translate(363.09999999999997px,146px);--lag:169ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(473px,259px);--to:translate(380.75px,146px);--lag:156ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(499px,252px);--to:translate(398.4px,146px);--lag:143ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(523px,245px);--to:translate(416.04999999999995px,146px);--lag:130ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(548px,255px);--to:translate(433.7px,146px);--lag:117ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(572px,242px);--to:translate(451.34999999999997px,146px);--lag:104ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(595px,255px);--to:translate(469px,146px);--lag:91ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(612px,234px);--to:translate(486.65px,146px);--lag:78ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(597px,214px);--to:translate(504.29999999999995px,146px);--lag:65ms"><use href="#queue-icon" transform="rotate(90)"/></g><g class="fp-person" style="--from:translate(620px,195px);--to:translate(523px,140px);--lag:52ms"><use href="#queue-icon" transform="rotate(-21)"/></g><g class="fp-person" style="--from:translate(598px,177px);--to:translate(541px,133px);--lag:39ms"><use href="#queue-icon" transform="rotate(-21)"/></g><g class="fp-person" style="--from:translate(603px,155px);--to:translate(559px,126px);--lag:26ms"><use href="#queue-icon" transform="rotate(-21)"/></g><g class="fp-person" style="--from:translate(591px,133px);--to:translate(579px,118px);--lag:13ms"><use href="#queue-icon" transform="rotate(0)"/></g><g class="fp-person" style="--from:translate(584px,107px);--to:translate(579px,100px);--lag:0ms"><use href="#queue-icon" transform="rotate(0)"/></g></g>
+  <g class="fp-moving"><use href="#walk-icon" class="fp-passer" visibility="hidden" style="--offset:0"/><use href="#walk-icon" class="fp-passer" visibility="hidden" style="--offset:0.16666666666666666"/><use href="#walk-icon" class="fp-passer" visibility="hidden" style="--offset:0.3333333333333333"/><use href="#walk-icon" class="fp-passer" visibility="hidden" style="--offset:0.5"/><use href="#walk-icon" class="fp-passer" visibility="hidden" style="--offset:0.6666666666666666"/><use href="#walk-icon" class="fp-passer" visibility="hidden" style="--offset:0.8333333333333334"/></g>
+</svg></div>
+    <div class="flow-key"><span>엘리베이터 대기</span><span>계단으로 이동</span><small>동선 이해를 위한 재구성</small></div>
+  </div>
+  <p class="flow-state" role="status" aria-live="polite">출입구로 들어온 학생들이 계단으로 가려면 대기줄을 가로질러야 합니다.</p>
+  <div class="flow-facts">
+    <div><span>현장 관찰</span><strong>약 50cm</strong><p>가장 붐비는 시간에는 대기줄이 출입구 바로 앞까지 이어졌습니다.</p></div>
+    <div><span>재학생 설문</span><strong>18명 <small>/ 22명</small></strong><p>응답자의 81.8%가 불편을 겪었고, 그중 13명은 안전도 걱정했습니다.</p></div>
+    <div><span>시범 운영 제안</span><strong>기존 장비 2대</strong><p>오전 10시 10분부터 40분까지 출입구 위 고보 프로젝터로 대기 시작선과 화살표를 비추는 안입니다.</p></div>
+  </div>
+  <div class="flow-compare">
+  <figure><img src="images/inha-flow-before.webp" width="1152" height="864" loading="lazy" decoding="async" alt="대기 인파가 로비와 계단 앞을 채운 모습을 재현한 3D 이미지"><figcaption><strong>혼잡 상황 재현</strong>로비 중앙에 모인 대기 인원</figcaption></figure>
+  <figure><img src="images/inha-flow-after.webp" width="1152" height="864" loading="lazy" decoding="async" alt="바닥에 대기 시작 위치를 투사하고 벽 쪽으로 줄을 정렬한 3D 시안"><figcaption><strong>개선 시안</strong>바닥 안내를 따라 늘어선 대기줄</figcaption></figure>
+</div>
+  <div class="flow-base"><span>인하로안전단 자체 설문 · 2026.11.30 – 12.06.</span><button type="button" class="flow-close">접기 ↑</button></div>
+</div>
+</section>
+<section aria-labelledby="certifications-title" class="section" id="certifications">
+<div class="section-heading"><h2 id="certifications-title">자격증</h2></div>
+<ul class="credentials">
+<li class="credential"><div class="cert-line"><h3>GTQ 1급</h3><time aria-label="취득일 2015.10.01" datetime="2015-10-01">2015.10.01</time></div><p>그래픽기술자격</p></li>
+<li class="credential"><div class="cert-line"><h3>AdSP</h3><time aria-label="취득일 2026.11.17" datetime="2026-11-17">2026.11.17</time></div><p>데이터분석 준전문가</p></li>
+<li class="credential"><div class="cert-line"><h3>한국사 1급</h3><time aria-label="취득일 2026.06.05" datetime="2026-06-05">2026.06.05</time></div><p>한국사능력검정시험</p></li>
+</ul>
+</section><section aria-labelledby="skills-title" class="section" id="skills">
+<div class="section-heading"><h2 id="skills-title">역량과 관심사</h2></div>
+<div class="interests">
+<div class="interest"><h3>해 온 일</h3><ul><li>콘텐츠 기획</li><li>그래픽 디자인</li><li>프로젝트 협업</li></ul></div>
+<div class="interest"><h3>배우는 중</h3><ul><li>Python</li><li>데이터 분석과 시각화</li><li>AI 활용</li><li>물류 이론</li></ul></div>
+<div class="interest"><h3>관심 분야</h3><ul><li>경영·비즈니스 기획</li><li>금융</li><li>물류</li><li>기업·공공기관 업무</li></ul></div>
+</div>
+</section><section aria-labelledby="contact-title" class="section contact" id="contact">
+<p class="kicker">연락</p><h2 id="contact-title">함께 해볼 일이 있나요?</h2><p>프로젝트나 활동에 관해 궁금한 점이 있으시면 편하게 연락해 주세요.</p>
+<div class="phone-area">
+<button aria-label="휴대폰 화면 켜고 알림 애니메이션 보기" class="phone-trigger" type="button">
+<span aria-hidden="true" class="float-phone">
+<span class="device">
+<span class="screen">
+<span class="lock-screen">
+<svg class="ocean" fill="none" preserveaspectratio="none" viewbox="0 0 220 460">
+<defs>
+<lineargradient id="skyline" x1="0" x2="0" y1="0" y2="1">
+<stop stop-color="#1547b5"></stop><stop offset=".42" stop-color="#5289ee"></stop><stop offset=".64" stop-color="#ffae8c"></stop><stop offset=".72" stop-color="#ffd490"></stop><stop offset="1" stop-color="#fe7545"></stop>
+</lineargradient>
+<lineargradient id="water" x1="0" x2=".35" y1="0" y2="1">
+<stop stop-color="#fbac89"></stop><stop offset=".13" stop-color="#8a90d7"></stop><stop offset=".45" stop-color="#416ad7"></stop><stop offset="1" stop-color="#0e2567"></stop>
+</lineargradient>
+<radialgradient id="sunset"><stop stop-color="#ffea9a" stop-opacity=".98"></stop><stop offset="1" stop-color="#ffa974" stop-opacity="0"></stop></radialgradient>
+</defs>
+<rect fill="url(#skyline)" height="460" width="220"></rect>
+<circle cx="145" cy="288" fill="url(#sunset)" r="78"></circle><circle cx="145" cy="289" fill="#fff8c9" r="23"></circle>
+<path d="M0 274L29 288L47 285L67 292L81 303L109 313L135 319L178 314L210 295L220 295V355H0Z" fill="#887fa9"></path>
+<path d="M0 286L31 301L57 302L82 320L105 326H0ZM220 302L191 308L166 327H220Z" fill="#505da2"></path>
+<path d="M0 323H220V460H0Z" fill="url(#water)"></path>
+<g stroke-linecap="round"><path d="M23 264h42m-21 3h42m8-2h8m79-12h33m-45-3h13" opacity=".7" stroke="#fff8ef"></path>
+<path d="M125 325h41m-36 3h29m-38 4h21m13 0h19m-44 4h30m-20 4h21m-35 4h23m7 0h11m-43 5h10m7 1h21m-28 6h30m-43 4h21m12 4h13m-20 5h12m-33 7h17" stroke="#ffdfa4" stroke-width="2"></path>
+<path d="M0 334h91m7 3h18m53 13h43M11 361h72m12-5h13m-14 16h40m-12 12h56m21 3h21m-80 8h42M4 379h73" opacity=".66" stroke="#b3c4ff" stroke-width="1.6"></path>
+</g>
+<path d="M0 301l20 16 18 4 12 12 26 8H0ZM220 334l-13 4-16 10 29-1ZM0 346l24 8 12 13 27 11 7 9 31 11H0ZM220 373l-19 15-22 7-28 18h69Z" fill="#233f84"></path>
+<path d="M0 359l34 19 8 21 49 13 36 20 39-17 23-3 31-21v69H0Z" fill="#0b2253"></path>
+<path d="M63 393v-32m-7 12 7-15 9 15zm-4 10 11-19 12 19zm137 35v-37m-8 15 8-17 8 17zm-6 9 14-23 11 23z" fill="#0b2253" stroke="#0b2253" stroke-width="3"></path>
+</svg>
+<span class="phone-day"></span><span class="phone-time"></span>
+<span class="phone-notice"><svg viewbox="0 0 36 36"><rect fill="#2463f7" height="36" rx="9" width="36"></rect><rect fill="white" height="17" rx="3" width="24" x="6" y="10"></rect><path d="M6 12l12 8 12-8" fill="none" stroke="#2463f7" stroke-width="1.7"></path></svg><span><b>고정우</b><br/>연락 주세요!</span><small>지금</small></span>
+<span class="home-line"></span>
+<svg class="signal" fill="white" viewbox="0 0 188 14">
+<path d="M3 11V9h2v2zm4 0V7h2v4zm4 0V5h2v6zm4 0V3h2v8zM21 5q6-6 12 0l-6 6z"></path>
+<rect fill="none" height="8" rx="2" stroke="white" width="16" x="168" y="3"></rect><rect height="4" rx="1" width="11" x="170" y="5"></rect><path d="M186 6h1v3h-1z"></path>
+</svg>
+</span>
+</span>
+<span class="lens"></span>
+<span class="alarm-pop"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6 3 6 3 8H3c0-2 3-2 3-8ZM10 20q2 3 4 0M2 8q0-3 2-5m18 5q0-3-2-5"></path></svg></span>
+<span class="pulse left"></span><span class="pulse right"></span>
+</span>
+</span>
+<span aria-hidden="true" class="phone-hint">휴대폰을 눌러 보세요</span>
+</button>
+<span class="desk-a11y phone-status" role="status"></span>
+</div>
+<div class="actions"><a class="button secondary" href="https://blog.naver.com/handaroon">개인 블로그 <span aria-hidden="true" class="arrow">↗</span></a><a class="button secondary" href="mailto:kjw050900@naver.com">개인 이메일 <span aria-hidden="true" class="arrow">↗</span></a><a class="button secondary" href="mailto:kjw050900@inha.edu">학교 이메일 <span aria-hidden="true" class="arrow">↗</span></a><a class="button secondary" href="tel:01092623708">개인 연락처 <span aria-hidden="true" class="arrow">↗</span></a></div>
+</section></main><footer class="shell"><span>© 2026 Jungwoo Ko</span><a href="#main">맨 위로 <svg aria-hidden="true" class="icon ArrowUp" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></a></footer><script id="jw-motion-script">
+// Motion study v2 (optimized): zero layout-thrash tilt, offstage animation pause, smooth reveals.
+;(() => {
+  'use strict';
+  const doc = document, root = doc.documentElement;
+  const one = (s, parent=doc) => parent.querySelector(s);
+  const all = (s, parent=doc) => Array.from(parent.querySelectorAll(s));
+  const stage = one('.stage'), desk = one('.desk-scene'), room = one('.room');
+  const cards = all('.project-card');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const fine = matchMedia('(hover: hover) and (pointer: fine)');
+  const paused = () => reduce.matches || (desk && desk.classList.contains('paused'));
+  const playing = new Set(), resets = [];
+  const ease = 'cubic-bezier(.22,1,.36,1)';
+
+  function animate(el, start, end, ms, delay=0) {
+    if (!el || !el.animate || paused()) return;
+    const anim = el.animate([start, end], {duration:ms, delay, easing:ease, fill:'backwards'});
+    playing.add(anim);
+    anim.onfinish = anim.oncancel = () => playing.delete(anim);
+  }
+  function rise(el, delay=0, y=16) {
+    animate(el, {opacity:0, transform:`translate3d(0,${y}px,0)`}, {opacity:1, transform:'none'}, 620, delay);
+  }
+  function lift(el, delay=0) {
+    animate(el,
+      {opacity:.08, clipPath:'inset(0 -12% 105% -12%)', transform:'translate3d(0,.28em,0)'},
+      {opacity:1, clipPath:'inset(-18% -12% -24% -12%)', transform:'none'}, 780, delay);
+  }
+  function openArt(el, delay=0) {
+    animate(el,
+      {opacity:.38, transform:'translate3d(0,14px,0) scale(.985)'},
+      {opacity:1, transform:'none'}, 680, delay);
+  }
+  function add(parent, name, tag='span') {
+    const node = doc.createElement(tag);
+    node.className = name;
+    node.setAttribute('aria-hidden', 'true');
+    parent.append(node);
+    return node;
+  }
+  function particles(container, count, rain) {
+    const frag = doc.createDocumentFragment();
+    for (let i = 0; i < count; i++) {
+      const p = doc.createElement('i');
+      p.setAttribute('aria-hidden', 'true');
+      p.style.left = (rain ? 1 + (i * 19 % 33) : 31 + (i * 13 % 15)) + '%';
+      if (rain) p.style.height = (2 + (i * 13 % 5) * .62) + 'cqh';
+      else p.style.top = (24 + (i * 7 % 14) + i * .75) + '%';
+      p.style.setProperty('--t', (rain ? 480 + (i * 119 % 395) : 3300 + (i * 571 % 2800)) + 'ms');
+      p.style.setProperty('--wait', -(70 + (i * 911 % 5500)) + 'ms');
+      frag.append(p);
+    }
+    container.append(frag);
+  }
+
+  if (!reduce.matches && room) {
+    add(room, 'mx-screen');
+    particles(add(room, 'mx-dust'), 9, false);
+    const photo = one('.artwork-game img');
+    if (photo && window.CSS && CSS.supports('width', '1cqh') && CSS.supports('container-type', 'size')) {
+      const frame = add(photo.parentElement, 'mx-diner');
+      photo.parentElement.insertBefore(frame, photo);
+      frame.append(photo);
+      particles(add(frame, 'mx-rain'), 26, true);
+      add(frame, 'mx-lights');
+    }
+  }
+
+  // Cached-rect pointer tilt: zero forced reflow during mouse movement
+  const rectInvalidators = [];
+  function follow(el, change) {
+    let raf = 0, px = 0, py = 0, box = null;
+    const clamp = v => Math.max(-1, Math.min(1, v));
+    function measure() { box = el.getBoundingClientRect(); }
+    function draw() {
+      raf = 0;
+      if (paused() || !fine.matches) return;
+      if (!box) measure();
+      if (box.width < 1 || box.height < 1) return;
+      change(clamp((px - box.left) * 2 / box.width - 1), clamp((py - box.top) * 2 / box.height - 1), true);
+    }
+    function reset() {
+      cancelAnimationFrame(raf); raf = 0; box = null;
+      change(0, 0, false);
+    }
+    el.addEventListener('pointerenter', () => {
+      if (!paused() && fine.matches) measure();
+    }, {passive:true});
+    el.addEventListener('pointermove', e => {
+      if (paused() || !fine.matches || e.pointerType === 'touch') return;
+      px = e.clientX; py = e.clientY;
+      if (!raf) raf = requestAnimationFrame(draw);
+    }, {passive:true});
+    el.addEventListener('pointerleave', reset);
+    el.addEventListener('pointercancel', reset);
+    resets.push(reset);
+    rectInvalidators.push(() => { box = null; });
+  }
+
+  let invRaf = 0;
+  function invalidateRects() {
+    if (invRaf) return;
+    invRaf = requestAnimationFrame(() => {
+      invRaf = 0;
+      for (const fn of rectInvalidators) fn();
+    });
+  }
+  window.addEventListener('scroll', invalidateRects, {passive:true});
+  window.addEventListener('resize', invalidateRects, {passive:true});
+
+  function prop(el, name, value, unit='px') {
+    const key = '--' + name, v = value.toFixed(2) + unit;
+    if (el.style.getPropertyValue(key) !== v) el.style.setProperty(key, v);
+  }
+  cards.forEach(card => follow(card, (x, y, active) => {
+    prop(card, 'rx', -2.1 * y, 'deg');
+    prop(card, 'ry', 2.8 * x, 'deg');
+    prop(card, 'fx', 6.5 * x);
+    prop(card, 'fy', 4.5 * y);
+    card.classList.toggle('mx-tilt', active);
+  }));
+
+  function homePosition() { resets.forEach(reset => reset()); }
+  function sync() {
+    const off = paused();
+    root.classList.toggle('mx-paused', off);
+    if (off) {
+      root.classList.remove('mx-intro');
+      homePosition();
+      for (const anim of playing) anim.cancel();
+      playing.clear();
+      cards.forEach(card => card.classList.remove('mx-preview'));
+    }
+  }
+  if (desk && window.MutationObserver) {
+    new MutationObserver(sync).observe(desk, {attributes:true, attributeFilter:['class']});
+  } else {
+    one('.pause')?.addEventListener('click', sync);
+  }
+  reduce.addEventListener('change', sync);
+  fine.addEventListener('change', homePosition);
+  window.addEventListener('blur', homePosition);
+  doc.addEventListener('visibilitychange', () => { if (doc.hidden) homePosition(); });
+  sync();
+
+  if ((!location.hash || location.hash === '#main') && !paused() && window.scrollY < 90) {
+    root.classList.add('mx-intro');
+    rise(one('.edition'), 0, 9);
+    all('#hero-title span').forEach((s, i) => lift(s, 50 + i * 85));
+    all('.hero-intro').forEach((p, i) => rise(p, 210 + i * 60, 12));
+    rise(one('.explore'), 300, 9);
+    rise(one('.controls'), 320, 9);
+    if (stage) animate(stage, {opacity:.52}, {opacity:1}, 480, 0);
+  }
+
+  if (!window.IntersectionObserver) return;
+
+  // Offstage animation pause observer (activates jw-perf-css rules)
+  const offstageTargets = [desk, one('.artwork-game'), one('.artwork-yeouido')].filter(Boolean);
+  if (offstageTargets.length) {
+    const offObs = new IntersectionObserver(entries => {
+      for (const e of entries) e.target.classList.toggle('jw-offstage', !e.isIntersecting);
+    }, {rootMargin:'120px 0px'});
+    offstageTargets.forEach(t => offObs.observe(t));
+  }
+
+  // Reveal observer
+  const observer = new IntersectionObserver(entries => {
+    let index = 0;
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      const el = e.target;
+      observer.unobserve(el);
+      if (paused()) continue;
+      const d = Math.min(3, index++) * 55;
+      el.classList.add('mx-seen');
+      if (el.matches('.project-card')) {
+        openArt(one('.artwork', el), d);
+        rise(one('.project-copy', el), d + 90, 12);
+        window.setTimeout(() => {
+          if (paused() || el.closest('[hidden]') || doc.hidden) return;
+          el.classList.add('mx-preview');
+          window.setTimeout(() => el.classList.remove('mx-preview'), 1600);
+        }, d + 340);
+      } else if (el.matches('.section-heading')) {
+        lift(one('h2', el), d);
+      } else if (el.matches('h2')) {
+        lift(el, d);
+      } else {
+        rise(el, d, 14);
+      }
+    }
+  }, {rootMargin:'0px 0px -3% 0px'});
+  all('.section-heading,.project-card,.profile-card,.profile-history>div,.principle,.timeline li,.credential,.interest,#contact-title').forEach(el => observer.observe(el));
+})();
+</script>
+<script id="jw-exhibits">
+/* Interactive exhibit: Inha 60th Anniversary Hall elevator queue flow */
+;(() => {
+  'use strict';
+  const q = (s, scope=document) => scope.querySelector(s);
+  const list = (s, scope=document) => Array.from(scope.querySelectorAll(s));
+  const root = document.documentElement;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const quiet = () => reduced.matches || root.classList.contains('mx-paused');
+  const scrollToEl = el => el.scrollIntoView({block:'start', behavior:quiet() ? 'instant' : 'smooth'});
+
+  function inha() {
+    const launch = q('.flow-launch'), box = q('#inha-flow'), board = q('#flow-scene'), button = q('.flow-toggle');
+    if (!launch || !box || !board || !button) return;
+    const route = q('#fp-walk-path'), people = list('.fp-passer', board);
+    const initial = q('.flow-state').textContent;
+    let expanded = false, guided = false, near = true, frame = 0, prev = 0, clock = 0, blend = 0, intro = null;
+    let pathLength = 0;
+    const positions = people.map(() => ({}));
+
+    function draw() {
+      if (!pathLength) pathLength = route.getTotalLength();
+      if (!pathLength) return;
+      for (let i = 0; i < people.length; i++) {
+        const t = (clock + i / people.length) % 1;
+        const congested = t < .2 ? t : t < .34 ? .2 + (t - .2) * .12 : .2168 + (t - .34) * (.7832 / .66);
+        const fraction = congested + (t - congested) * blend;
+        const pos = route.getPointAtLength(fraction * pathLength);
+        const forward = route.getPointAtLength(Math.min(1, fraction + .005) * pathLength);
+        const angle = Math.atan2(forward.y - pos.y, forward.x - pos.x) * 180 / Math.PI;
+        positions[i].transform = `translate(${pos.x.toFixed(1)} ${pos.y.toFixed(1)}) rotate(${angle.toFixed(1)})`;
+        positions[i].alpha = String(Math.min(1, t * 23, (1 - t) * 23));
+      }
+      for (let i = 0; i < people.length; i++) {
+        const p = positions[i], el = people[i];
+        if (p.oldTransform !== p.transform) el.setAttribute('transform', p.oldTransform = p.transform);
+        if (p.oldAlpha !== p.alpha) el.setAttribute('opacity', p.oldAlpha = p.alpha);
+        if (!p.shown) { el.removeAttribute('visibility'); p.shown = true; }
+      }
+    }
+
+    function tick(now) {
+      if (prev && now - prev < 16) { frame = requestAnimationFrame(tick); return; }
+      const dt = prev ? Math.min(64, now - prev) : 0;
+      prev = now;
+      clock = (clock + dt / (guided ? 7100 : 8300)) % 1;
+      blend += ((guided ? 1 : 0) - blend) * Math.min(1, dt / 300);
+      draw();
+      frame = requestAnimationFrame(tick);
+    }
+
+    function sync() {
+      if (frame) cancelAnimationFrame(frame);
+      prev = 0; frame = 0;
+      if (quiet()) { blend = Number(guided); intro?.cancel(); }
+      if (!expanded || document.hidden || !near || box.closest('[hidden]')) return;
+      draw();
+      if (!quiet()) frame = requestAnimationFrame(tick);
+    }
+
+    function open(value, scroll) {
+      expanded = value;
+      box.hidden = !value;
+      launch.setAttribute('aria-expanded', String(value));
+      q('.flow-expand span', launch).textContent = value ? '접기' : '동선 비교하기';
+      if (value) {
+        if (!quiet() && box.animate) {
+          intro = box.animate([{opacity:0, transform:'translate3d(0,12px,0)'}, {opacity:1, transform:'none'}],
+            {duration:440, easing:'cubic-bezier(.22,1,.36,1)'});
+        }
+        if (scroll) scrollToEl(box);
+      }
+      sync();
+    }
+
+    function change() {
+      guided = !guided;
+      box.classList.toggle('guided', guided);
+      button.setAttribute('aria-pressed', String(guided));
+      q('span:last-child', button).textContent = guided ? '유도선 끄기' : '유도선 켜기';
+      q('.flow-head strong span').textContent = guided ? '개선 동선 시안' : '기존 동선';
+      q('#route-desc').textContent = guided
+        ? '대기줄이 벽을 따라 정렬되어, 출입구와 중앙 계단 사이의 통로가 열립니다.'
+        : '엘리베이터 대기줄과 출입구에서 중앙 계단으로 가는 길이 겹칩니다.';
+      q('.flow-state').textContent = guided
+        ? '대기 시작선을 계단 통로 뒤로 옮기면, 줄을 가로지르지 않고 중앙 계단까지 갈 수 있습니다.'
+        : initial;
+      sync();
+    }
+
+    launch.addEventListener('click', () => open(!expanded, !expanded));
+    button.addEventListener('click', change);
+    function collapse() {
+      open(false, false);
+      launch.focus({preventScroll:true});
+      scrollToEl(launch);
+    }
+    q('.flow-close').addEventListener('click', collapse);
+    box.addEventListener('keydown', e => { if (e.key === 'Escape') collapse(); });
+
+    if (window.IntersectionObserver) {
+      new IntersectionObserver(entries => { near = entries[0].isIntersecting; sync(); }).observe(board);
+    }
+    function onRoute() {
+      if (location.hash === '#inha-flow') open(true, true);
+      else sync();
+    }
+    window.addEventListener('hashchange', onRoute);
+    window.addEventListener('pageshow', sync);
+    document.addEventListener('visibilitychange', sync);
+    reduced.addEventListener('change', sync);
+    new MutationObserver(sync).observe(root, {attributes:true, attributeFilter:['class']});
+    onRoute();
+  }
+
+  try { inha(); } catch (e) { console.error('Inha exhibit', e); }
+})();
+</script>
+</body></html>
