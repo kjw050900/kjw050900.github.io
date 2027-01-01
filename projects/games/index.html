@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>게임 프로젝트 | 고정우 포트폴리오</title><meta name="description" content="메뉴판에 없는 주문과 여의도 2008의 게임 기획 및 인터랙션 디자인을 소개합니다.">
+<script>(()=>{try{const v=location.protocol==='file:'&&new URLSearchParams(location.search).get('theme');if((v||localStorage.getItem('jw.portfolio.theme'))==='night')document.documentElement.dataset.theme='night'}catch{}})()</script>
+<link rel="stylesheet" href="../../assets/css/styles.css"><link rel="stylesheet" href="../briefs/press.css">
+<link rel="stylesheet" href="../briefs/collections.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css">
+<style id="yeouido-2008-styles">
+/* Selected Work / Yeouido 2008 KRX HTS Terminal */
+.projects > [data-project="yeouido-2008"] {grid-column:1 / -1; min-width:0}
+.projects .artwork.artwork-yeouido {
+  position:relative; width:100%; aspect-ratio:2.85;
+  background:#1f2732; overflow:hidden; color:#eff0f2;
+  font-family:'IBM Plex Mono','Pretendard',monospace;
+}
+.yd-bg {
+  position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
+  object-position:center 56%; filter:brightness(.56) contrast(1.08) saturate(.72);
+  transform:scale(1.02); transition:transform .72s cubic-bezier(.2,.83,.25,1);
+}
+.project-card:hover .artwork-yeouido .yd-bg,
+.project-card:focus-visible .artwork-yeouido .yd-bg {transform:scale(1.06)}
+.yd-shade {
+  position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(90deg,rgba(19,25,33,.92) 0%,rgba(24,33,45,.72) 48%,rgba(19,25,33,.46) 100%);
+}
+.yd-frame {
+  position:relative; z-index:2; height:100%;
+  display:flex; flex-direction:column; justify-content:space-between;
+  padding:clamp(14px,2.4cqw,28px) clamp(16px,3cqw,34px);
+}
+.yd-bar {
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  background:#2c486b; border:1px solid rgba(255,255,255,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.24);
+  padding:6px 10px; font-size:clamp(10px,1.05cqw,12px); color:#eef3f9;
+  letter-spacing:.02em;
+}
+.yd-bar-l {display:flex; align-items:center; gap:8px; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.yd-dot {width:7px; height:7px; border-radius:99px; background:#e05252; flex:none; box-shadow:0 0 0 2px rgba(224,82,82,.28)}
+.yd-winbtns {display:flex; gap:4px; flex:none; font-size:10px; opacity:.86}
+.yd-winbtns i {display:inline-flex; align-items:center; justify-content:center; width:15px; height:14px; font-style:normal; background:#e1e4e8; color:#181b20; border:1px solid #7d8590; line-height:1}
+.yd-main {
+  display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);
+  align-items:end; gap:clamp(16px,3cqw,36px); margin:auto 0;
+  padding-top:clamp(10px,1.5cqw,18px);
+}
+.yd-meta {display:flex; align-items:center; gap:8px; font-size:clamp(10px,1.05cqw,12px); color:#b7c4d4; margin-bottom:8px; font-variant-numeric:tabular-nums}
+.yd-badge {background:rgba(209,32,32,.9); color:#fff; padding:2px 6px; font-weight:600; font-size:10px; letter-spacing:.04em}
+.yd-title {
+  margin:0; font-family:'Pretendard',sans-serif; font-weight:800;
+  font-size:clamp(26px,4.2cqw,52px); line-height:1.05; letter-spacing:-.04em; color:#f4f6f9;
+  text-shadow:0 2px 16px rgba(0,0,0,.45);
+}
+.yd-title span {color:#9fc2ee; font-family:'IBM Plex Mono',monospace; font-weight:600; letter-spacing:-.03em}
+.yd-sub {margin:8px 0 0; font-family:'Pretendard',sans-serif; font-size:clamp(12px,1.35cqw,15px); color:#cfd8e3; line-height:1.45; max-width:34em}
+.yd-chart-panel {
+  background:rgba(239,240,242,.95); border:1px solid #7d8590;
+  box-shadow:inset 1px 1px 0 #fff,0 14px 32px rgba(8,12,18,.42);
+  padding:clamp(8px,1.3cqw,14px); color:#181b20;
+}
+.yd-chart-head {
+  display:flex; justify-content:space-between; align-items:baseline; gap:8px;
+  font-size:clamp(10px,1cqw,11.5px); border-bottom:1px solid #c3c8cf;
+  padding-bottom:6px; margin-bottom:6px; font-variant-numeric:tabular-nums;
+}
+.yd-chart-head strong {font-weight:700; color:#181b20}
+.yd-chart-head .yd-dn {color:#1650a6; font-weight:700}
+.yd-chart-head .yd-up {color:#d12020; font-weight:700}
+.yd-chart-svg {display:block; width:100%; height:auto; max-height:108px}
+.yd-strip {
+  display:flex; flex-wrap:wrap; align-items:center; gap:clamp(10px,2cqw,22px);
+  padding-top:8px; border-top:1px solid rgba(255,255,255,.16);
+  font-size:clamp(10px,1.05cqw,12px); color:#d8e0ea; font-variant-numeric:tabular-nums;
+}
+.yd-strip b {color:#8fb8ec; font-weight:600; margin-right:5px}
+.yd-strip .up {color:#ff8080; font-weight:600}
+.yd-strip .dn {color:#7eb4ff; font-weight:600}
+
+@media(min-width:761px){
+  .projects [data-project="yeouido-2008"] .project-copy p:last-child{max-width:60em}
+}
+@media(max-width:760px){
+  .projects .artwork.artwork-yeouido {aspect-ratio:1.36}
+  .yd-main {grid-template-columns:1fr; gap:10px}
+  .yd-chart-panel {display:none}
+}
+@media(prefers-reduced-motion:reduce){.yd-bg{transition:none}}
+</style>
+<style id="offmenu-styles">
+.artwork-game{background:#2b1b12;color:#ffe8c2}
+.artwork-game img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:58% center;transform:scale(1.015);transition:transform .72s var(--ease)}
+.game-card-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,8,5,.83),rgba(13,8,5,.1) 72%);pointer-events:none}
+.game-card-title{font-family:Galmuri11,'NeoDunggeunmo','DungGeunMo','GulimChe',monospace;position:absolute;left:8%;bottom:10%;z-index:1;font-size:clamp(23px,9cqw,46px);line-height:1.05;letter-spacing:-.05em;font-weight:800;color:#ffe8c2;text-shadow:0 2px 10px #150b06}
+.project-card:hover .artwork-game img,.project-card:focus-visible .artwork-game img{transform:scale(1.07)}
+@media(prefers-reduced-motion:reduce){.artwork-game img{transition:none}}
+</style>
+<style>.jw-shelf .shell{max-width:1130px}
+.jw-shelf .projects{gap:36px clamp(20px,2.7vw,38px)}
+.jw-shelf .projects>[data-project]{grid-column:auto;min-width:0}
+.jw-shelf .projects .artwork{width:100%;aspect-ratio:1.55;container-type:size;overflow:hidden;border-radius:14px}
+.jw-shelf .project-copy{padding-top:18px}
+.jw-shelf .project-copy h3{margin:7px 0 10px}
+.jw-shelf .project-copy p:last-child{font-size:15px;line-height:1.65}
+.yd-frame{width:100%;padding:4cqw;overflow:hidden}
+.yd-bar{gap:8px;line-height:1.35}
+.yd-bar-l>span{overflow:hidden;text-overflow:ellipsis}
+.yd-main{grid-template-columns:1fr;align-content:center;gap:10px;padding:0}
+.yd-title{font-size:7cqw}
+.yd-meta{margin-bottom:7px}
+.yd-chart-panel{display:block;padding:6px 10px}
+.yd-chart-svg{height:11cqw}
+.yd-chart-head{margin-bottom:3px;padding-bottom:3px}
+.yd-sub,.yd-strip>span:last-child{display:none}
+.yd-strip{gap:10px;padding-top:6px}
+.yd-bar,.yd-strip,.yd-meta,.yd-chart-head{font-size:clamp(10px,2.1cqw,12px)}
+@container(max-width:460px){
+ .yd-chart-panel,.yd-meta span:not(.yd-badge),.yd-strip>span:nth-child(3){display:none}
+ .yd-title{font-size:9cqw}
+}
+@media(prefers-reduced-motion:no-preference){
+ .jw-shelf .project-card{animation:game-in .55s var(--ease) backwards}
+ .jw-shelf .project-card:nth-child(2){animation-delay:.085s}
+ .jw-shelf .project-card:is(:hover,:focus-visible) .yd-dot{animation:market-pulse .85s ease-in-out infinite alternate}
+ .jw-shelf .project-card:is(:hover,:focus-visible) .yd-chart-svg path:nth-child(2){stroke-dasharray:1;animation:market-draw .95s var(--ease) both}
+ .jw-shelf .project-card:is(:hover,:focus-visible) .artwork-game img{transform:scale(1.06)}
+ @keyframes game-in{from{opacity:0;transform:translateY(12px)}}
+ @keyframes market-pulse{to{box-shadow:0 0 10px #ff6060}}
+ @keyframes market-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+}
+@media(max-width:760px){.jw-shelf .shell{max-width:530px}.jw-shelf .projects .artwork{aspect-ratio:1.65}}
+</style><link rel="stylesheet" href="../../assets/css/portfolio-v3.css"><script defer src="../../assets/js/portfolio-v3.js"></script>
+<link rel="stylesheet" href="../../assets/css/portfolio-v31.css"><script defer src="../../assets/js/portfolio-v31.js"></script>
+<link rel="icon" type="image/svg+xml" href="../../images/jk.svg"><link rel="stylesheet" href="../../assets/css/brand-v32.css"><link rel="stylesheet" href="../../assets/css/work-v33.css"><script defer src="../../assets/js/work-v33.js"></script></head>
+<body data-page="games" data-group="games" class="press-page jw-shelf"><a class="skip" href="#main">본문 바로가기</a><div class="shell"><header class="press-top"><a href="../../index.html#work-games"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg>프로젝트 목록</a><span class="press-id">PROJECT 06 / 06</span><a href="../../index.html#main">고정우</a></header>
+<main id="main"><div class="ed-head"><div><span>GAMES　/　02</span><h1>게임 프로젝트</h1></div>
+<p>심야식당 손님에게 건넬 한마디부터 폭락장에서 내릴 매매 결정까지, 플레이어의 선택이 이야기를 바꾸는 두 게임을 기획했습니다.</p></div>
+<div class="projects"><a class="project-card" data-work="offmenu-diner" id="work-offmenu-diner" data-kind="game" href="../offmenu-diner/index.html">
+<div aria-hidden="true" class="artwork artwork-game" style="position:relative;overflow:hidden;background:#24170e"><img alt="" src="../offmenu-diner/cover.webp" loading="lazy" style="display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;"><span style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,9,5,.82),rgba(15,9,5,.08) 78%);pointer-events:none"></span><span style="font-family:Galmuri11,'NeoDunggeunmo','DungGeunMo','GulimChe',monospace;position:absolute;left:7%;bottom:12%;color:#ffe7bb;text-shadow:0 2px 8px #150b06;font-weight:750;font-size:clamp(20px,6.6cqw,36px);letter-spacing:-.05em;line-height:1.15">메뉴판에<br>없는 주문</span></div>
+<div class="project-copy"><p class="kicker">개인 게임 프로젝트<span aria-hidden="true"> · </span>인터랙티브 디자인</p><h3>메뉴판에 없는 주문 <svg aria-hidden="true" class="icon ArrowUpRight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></h3><div class="jw-scale jw-game-count"><span><b class="jw-count" data-total="7"><span aria-hidden="true">7</span><span class="jw-spoken">7</span></b>일의 이야기</span><span><b class="jw-count" data-total="28"><span aria-hidden="true">28</span><span class="jw-spoken">28</span></b>쌍의 단서</span><span><b class="jw-count" data-total="5"><span aria-hidden="true">5</span><span class="jw-spoken">5</span></b>가지 결말</span></div><p>2002년 구로동 심야식당을 배경으로, 손님의 대화와 선택을 통해 이야기를 풀어가는 픽셀아트 추리·요리 내러티브 게임을 기획했습니다.</p></div>
+</a>
+<a class="project-card" data-work="yeouido-2008" id="work-yeouido-2008" data-kind="game" data-project="yeouido-2008" href="../yeouido-2008/index.html">
+<div aria-hidden="true" class="artwork artwork-yeouido">
+  <img class="yd-bg" src="../yeouido-2008/cover.webp" decoding="async" loading="lazy" alt="">
+  <span class="yd-shade"></span>
+  <div class="yd-frame">
+    <div class="yd-bar">
+      <span class="yd-bar-l"><i class="yd-dot"></i><span>[0000] 여의도 2008 : 검은 가을 — KRX 실전 장세 터미널</span></span>
+      <span class="yd-winbtns"><i>_</i><i>□</i><i>×</i></span>
+    </div>
+    <div class="yd-main">
+      <div>
+        <div class="yd-meta"><span class="yd-badge">KRX 2008 LIVE</span><span>주식·생존 시뮬레이션</span><span>·</span><span>6막 48턴</span></div>
+        <div class="yd-title">여의도 <span>2008</span></div>
+        <p class="yd-sub">서브프라임 경색 · 환율 급등 · 리먼 쇼크 · 한·미 통화스와프 반전</p>
+      </div>
+      <div class="yd-chart-panel">
+        <div class="yd-chart-head"><strong>KOSPI 2008</strong><span class="yd-dn">1,852.4 → 892.1 (-51.8%)</span></div>
+        <svg class="yd-chart-svg" viewBox="0 0 320 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 24H320M0 48H320M0 72H320" stroke="#c3c8cf" stroke-width="1"/>
+          <path pathLength="1" d="M8 20L34 26L58 18L84 32L112 29L138 42L166 56L194 48L222 70L248 84L266 78L292 60L314 54" stroke="#1650a6" stroke-width="2.4" stroke-linejoin="round"/>
+          <circle cx="248" cy="84" r="3.5" fill="#d12020"/>
+          <line x1="248" y1="8" x2="248" y2="88" stroke="#d12020" stroke-width="1" stroke-dasharray="3 3"/>
+          <rect x="206" y="6" width="84" height="16" fill="#7f2323"/>
+          <text x="248" y="17" fill="#fff" font-size="8.5" font-family="IBM Plex Mono,monospace" text-anchor="middle">2008.10.24 892</text>
+        </svg>
+      </div>
+    </div>
+    <div class="yd-strip">
+      <span><b>KOSPI</b><span class="dn">1,852.4</span></span>
+      <span><b>USD/KRW</b><span class="up">945.0</span></span>
+      <span><b>기준금리</b>5.00%</span>
+      <span><b>화면</b>[0100] 매매데스크 · [0500] 위기기록 · [0810] 메신저</span>
+    </div>
+  </div>
+</div>
+<div class="project-copy"><p class="kicker">개인 게임 프로젝트<span aria-hidden="true"> · </span>금융 시뮬레이션 UI</p><h3>여의도 2008 <svg aria-hidden="true" class="icon ArrowUpRight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></h3><div class="jw-scale jw-game-count"><span><b class="jw-count" data-total="6"><span aria-hidden="true">6</span><span class="jw-spoken">6</span></b>막</span><span><b class="jw-count" data-total="48"><span aria-hidden="true">48</span><span class="jw-spoken">48</span></b>턴</span></div><p>2008년 글로벌 금융위기 장세를 배경으로, 코스피 급락과 환율 급등 속에서 살아남는 KRX 실전 HTS 터미널형 주식·생존 시뮬레이션을 제작했습니다.</p></div>
+</a></div></main>
+<div style="height:clamp(36px,6vw,84px)"></div><nav class="press-next" aria-label="프로젝트 이동"><a href="../../index.html#work-games">← 프로젝트 목록</a><a href="../../index.html#contact"><span><small>포트폴리오</small>고정우에게 연락하기</span><svg aria-hidden="true" class="icon ArrowUpRight" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a></nav></div></body></html>
